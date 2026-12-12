@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.env
+.env.local
+data/orders.json
+data/users.json
+data/settings.json
+.DS_Store

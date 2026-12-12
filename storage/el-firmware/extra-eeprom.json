@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "008208c1-e63f-4a8c-9459-8c4d1cc781c2",
+    "brand": "INVERTER AC",
+    "title": "F50AB-22 F1 REV 1.7 W P",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_F50AB-22-F1-REV-1.7-W-P_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "03d10f71-b215-4205-afea-14f56d90d1c4",
+    "brand": "INVERTER AC",
+    "title": "MITE50GREEN",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MITE50GREEN_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "0444be25-e4e1-4ee2-b4ee-13a74180c222",
+    "brand": "INVERTER AC",
+    "title": "MIVR50BS-B5S",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIVR50BS-B5S_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "06d794e4-a47a-4cd4-b818-974548b30e17",
+    "brand": "INVERTER AC",
+    "title": "MITP50CM OUD GREEN 6 IGBT DC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MITP50CM-OUD-GREEN-6-IGBT-DC-MOTOR_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "0824563f-1ee6-42e1-b7f6-9c749ff5f8ad",
+    "brand": "INVERTER PCB",
+    "title": "A010012V1.4",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_A010012V1.4_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "08333430-aa25-4ab2-b3f2-9292b6540177",
+    "brand": "HAIER",
+    "title": "HAIER INVERTER ODU HZN V12634 AC MOTOR DOUBLE BOARD",
+    "mcu": "24C04",
+    "fileName": "EL_HAIER_HAIER-INVERTER-ODU-HZN-V12634-AC-MOTOR-DOU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "0876ae3f-9da9-4973-a8ea-a0335ad6f1de",
+    "brand": "INVERTER PCB",
+    "title": "OPCB05-444-V04 AC MOTOR INV.ODU",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_OPCB05-444-V04-AC-MOTOR-INV.ODU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "09407ab4-12b8-4b7b-84f9-85e5cf2e64cc",
+    "brand": "GODREJ",
+    "title": "YF50GD-3S-24M-S F1-S REV 1.2 GODREJ AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_GODREJ_YF50GD-3S-24M-S-F1-S-REV-1.2-GODREJ-AC-MOT_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "09a5d5ee-a4a3-418c-a52e-7e4e7f3585ba",
+    "brand": "INVERTER PCB",
+    "title": "20230710 31123 F5 ERROR",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_20230710-31123-F5-ERROR_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "0b333f4d-db5a-4b53-b50f-6dc84afc31a5",
+    "brand": "WHIRLPOOL",
+    "title": "MIV35AB-WP-20 AB-19 REV 1.7 IDU BLDC MOTOR WHIRLPOOL",
+    "mcu": "24C04",
+    "fileName": "EL_WHIRLPOOL_MIV35AB-WP-20-AB-19-REV-1.7-IDU-BLDC-MOTOR_24C04_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "0b86804b-0958-48df-9eea-50c5eb393e49",
+    "brand": "WHIRLPOOL",
+    "title": "MITE72AB-WP-3S",
+    "mcu": "24C04",
+    "fileName": "EL_WHIRLPOOL_MITE72AB-WP-3S_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "0d360635-63df-48cd-9061-a1053973df28",
+    "brand": "INVERTER PCB",
+    "title": "MIV72BS-B3S INV.IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV72BS-B3S-INV.IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "0ed32fb6-9e85-4485-9f22-e2e2430193fe",
+    "brand": "INVERTER PCB",
+    "title": "IFB-AC02IN5.RWPE.170109",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_IFB-AC02IN5.RWPE.170109_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "0f946e37-7e4a-4a29-aeba-b374105cf8eb",
+    "brand": "HAIER",
+    "title": "V13070 HAIRE INV IDU",
+    "mcu": "24C04",
+    "fileName": "EL_HAIER_V13070-HAIRE-INV-IDU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "15db8d1c-5054-483a-848d-dae204ac8b70",
+    "brand": "INVERTER PCB",
+    "title": "MIV50LT INV.PG",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50LT-INV.PG_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "160de153-0c7a-4486-87e2-f4e5b2d4e915",
+    "brand": "VOLTAS",
+    "title": "GRJW843-A1 VI VOLTAS ODU INVERTER",
+    "mcu": "24C08",
+    "fileName": "EL_VOLTAS_GRJW843-A1-VI-VOLTAS-ODU-INVERTER_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "16e85afc-7ec2-413e-86c3-e8e4540b9b71",
+    "brand": "PANASONIC",
+    "title": "MIV50AP-YC-20I MIV50AP-YC-20I REV 1.1 PANASONIC INV. IDU BLDC",
+    "mcu": "24C02",
+    "fileName": "EL_PANASONIC_MIV50AP-YC-20I-MIV50AP-YC-20I-REV-1.1-PANA_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "1824eb4f-c8eb-410e-9f83-38dd69a69882",
+    "brand": "LLOYD",
+    "title": "YMIVR50HV-SC-6-5 MIVR50HV-DC-24 REV 1.0 LLOYD INV IDU BLDC BIG",
+    "mcu": "24C02",
+    "fileName": "EL_LLOYD_YMIVR50HV-SC-6-5-MIVR50HV-DC-24-REV-1.0-LL_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "185f45cc-912e-4abe-a099-8e75f7875ed6",
+    "brand": "INVERTER PCB",
+    "title": "SXW-NEC1D ODU AC FAN INVERTER",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_SXW-NEC1D-ODU-AC-FAN-INVERTER_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "1a8da8f8-c185-4093-b5bf-17fdbd9eba30",
+    "brand": "INVERTER PCB",
+    "title": "IFB VF211ECPCB070 FL WASING MACINE",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_IFB-VF211ECPCB070-FL-WASING-MACINE_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "1b0703e3-8677-4cd9-a92f-effbe42486d6",
+    "brand": "INVERTER PCB",
+    "title": "PCB05-345-V02",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_PCB05-345-V02_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "1b37d90e-f934-4980-b33b-782ff52304ff",
+    "brand": "INVERTER PCB",
+    "title": "SX-W-NEC52-SLAC INV ODU",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_SX-W-NEC52-SLAC-INV-ODU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "1b3c0d25-73b8-4b3e-a793-94858769f0c6",
+    "brand": "PANASONIC",
+    "title": "MITE72AP-19 MITE72AP-RS VER. 1.2 PANASONIC ODU BLDC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_PANASONIC_MITE72AP-19-MITE72AP-RS-VER.-1.2-PANASONIC_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "1b88fa71-adf5-4b18-bd60-d0c224a1596a",
+    "brand": "INVERTER PCB",
+    "title": "MITE50AP-RS INV.ODU BLDC",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_MITE50AP-RS-INV.ODU-BLDC_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "1e235de7-0ead-40c5-9733-e1324986b57d",
+    "brand": "INVERTER AC",
+    "title": "F35BS-B3S-YWF F1 REV. 1.7 ODU AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_F35BS-B3S-YWF-F1-REV.-1.7-ODU-AC-MOTOR_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "1e2cd03e-1cce-4b29-928a-a7ec93538d7d",
+    "brand": "INVERTER AC",
+    "title": "MITE49BS B3S",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MITE49BS-B3S_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "20935cca-27fa-4ceb-b1ca-b0b298a809d6",
+    "brand": "LLOYD",
+    "title": "YF35HV-3SECO-GM12-1 F1 REV 1.7 LLOYD ODU AC MOTOR (1TON)",
+    "mcu": "24C04",
+    "fileName": "EL_LLOYD_YF35HV-3SECO-GM12-1-F1-REV-1.7-LLOYD-ODU-A_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "2224eec7-34ad-40f4-972c-603da1513510",
+    "brand": "INVERTER AC",
+    "title": "MITE50 VT",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MITE50-VT_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "24b6263d-d02e-4a8e-8051-12ffec2887e2",
+    "brand": "INVERTER PCB",
+    "title": "SX-W-N64SL2PA-DRED AC MOTOR INV. ODU",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_SX-W-N64SL2PA-DRED-AC-MOTOR-INV.-ODU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "257df049-9260-4ed8-b696-0faeefe29d33",
+    "brand": "DAIKIN",
+    "title": "IC-C76 - DAIKIN INV. UVW MOTOR IDU",
+    "mcu": "24C08",
+    "fileName": "EL_DAIKIN_IC-C76-DAIKIN-INV.-UVW-MOTOR-IDU_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "29412012-7d11-45f1-a07e-3e741e910c08",
+    "brand": "HITACHI",
+    "title": "RRZK3625C7-A30C5 IDU INV HITACHI",
+    "mcu": "24C02",
+    "fileName": "EL_HITACHI_RRZK3625C7-A30C5-IDU-INV-HITACHI_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "2950d486-dd3a-4fb4-aeeb-f435fdc45310",
+    "brand": "INVERTER PCB",
+    "title": "WAC50ED- WAC50VT-L REV 1.1",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_WAC50ED-WAC50VT-L-REV-1.1_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "29936dcb-17ed-4dda-95a6-c218914dd99f",
+    "brand": "INVERTER PCB",
+    "title": "CE-KFR48W-BP2(343PFC).13.WP2-1 INV AC MOTOR ODU",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_CE-KFR48W-BP2-343PFC-.13.WP2-1-INV-AC-MOTO_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "29e87e81-c103-47d8-9d43-1b9e2a6c962f",
+    "brand": "INVERTER PCB",
+    "title": "MIV50AP-YC-20I INV. IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50AP-YC-20I-INV.-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "2afa24a3-a9a0-4afa-a082-8a498ed586c2",
+    "brand": "LLOYD",
+    "title": "F35HV-3S-PRE CELZOA0047 LLOYD ODU AC",
+    "mcu": "24C04",
+    "fileName": "EL_LLOYD_F35HV-3S-PRE-CELZOA0047-LLOYD-ODU-AC_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "2c7e0e66-4042-4e87-a0cc-6fd65bc127ee",
+    "brand": "INVERTER AC",
+    "title": "F50VT-19-CZJ F1 REV1.6 VOLTAS AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_F50VT-19-CZJ-F1-REV1.6-VOLTAS-AC-MOTOR_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "2cd51b3b-5fd7-405c-a8c1-a5e47b210ec5",
+    "brand": "INVERTER PCB",
+    "title": "MIV50AB-VT INV.PG IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50AB-VT-INV.PG-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "2dfe6d44-44ba-4438-b59f-72b00a6874b5",
+    "brand": "INVERTER PCB",
+    "title": "MIVR50BS-HI-DWF IND DC INVTER",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIVR50BS-HI-DWF-IND-DC-INVTER_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "2fc0aa92-e5f0-413c-b288-4a6d33d00d7b",
+    "brand": "PANASONIC",
+    "title": "F50AP-AD-20S F1 REV 1.7 PANASONIC ODU BLDC ACA20EL07404 ACXA73-39670-AN KTK130D4UFE3",
+    "mcu": "24C04",
+    "fileName": "EL_PANASONIC_F50AP-AD-20S-F1-REV-1.7-PANASONIC-ODU-BLDC_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "2fc13284-d1c5-443b-9cc5-b50b61665865",
+    "brand": "INVERTER AC",
+    "title": "F35HV-3S-HL NEW GSCELZOA0047 F1 REV 1.6 LLOYD INV ODU AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_F35HV-3S-HL-NEW-GSCELZOA0047-F1-REV-1.6-LL_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "317d3c37-af74-4aed-b380-4beb58b04510",
+    "brand": "INVERTER PCB",
+    "title": "SAMSUNG DB41-00971A",
+    "mcu": "24C08",
+    "fileName": "EL_INVERTER-PCB_SAMSUNG-DB41-00971A_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "334f79fd-2331-4bd7-be44-96a9be9c7a04",
+    "brand": "INVERTER PCB",
+    "title": "WGPID18005 V1.5 INV. PG IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_WGPID18005-V1.5-INV.-PG-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "3540444a-ad38-4d07-8647-6457dca0ddf2",
+    "brand": "INVERTER AC",
+    "title": "YF50HV-5SECO-GM12 LODDY ODU FILE",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_YF50HV-5SECO-GM12-LODDY-ODU-FILE_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "38dd6019-6c4d-4b12-9d4b-f9eb1f579df9",
+    "brand": "LLOYD",
+    "title": "F50HV-3S-PRI F1REV 1.7 LLOYD INV.ODU AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_LLOYD_F50HV-3S-PRI-F1REV-1.7-LLOYD-INV.ODU-AC-MO_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "3942ad17-aa48-45cc-808e-6add5fee32f4",
+    "brand": "INVERTER AC",
+    "title": "F50AB-LP-3S F1 REV 1.6 ODU GIC 18ITC3-WUA AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_F50AB-LP-3S-F1-REV-1.6-ODU-GIC-18ITC3-WUA_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "3978f8f1-a1df-4718-bc65-e0c34107decf",
+    "brand": "INVERTER PCB",
+    "title": "SX-LBP2-T42-V2 PG MOTOR INV.IDU",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_SX-LBP2-T42-V2-PG-MOTOR-INV.IDU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "397eb5d8-140e-4b1d-9cce-c030516684df",
+    "brand": "CARRIER",
+    "title": "ASSY. IDU PCB 16K - 12F INV 3 STAR R-32 (WELLGO) WGPID18014 V1.4 CARRIER",
+    "mcu": "24C04",
+    "fileName": "EL_CARRIER_ASSY.-IDU-PCB-16K-12F-INV-3-STAR-R-32-WELL_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "3a4daa15-0571-4580-a3a9-12992943c714",
+    "brand": "INVERTER PCB",
+    "title": "MIV50AP-YC-20I",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50AP-YC-20I_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "3b9e0bfc-509c-4d79-bbc4-ce6d9bdb01bc",
+    "brand": "INVERTER PCB",
+    "title": "A010186V1.1",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_A010186V1.1_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "41b341dd-b43a-4bad-8597-31dc877b8e31",
+    "brand": "INVERTER AC",
+    "title": "MITE50ED-GD-3S MITE35DG-AB REV 1.4",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MITE50ED-GD-3S-MITE35DG-AB-REV-1.4_24C02_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "440e7c54-cd88-4094-9b09-88ac52d0896d",
+    "brand": "INVERTER AC",
+    "title": "MIV72AB-GD-19 GIC24ITC3-WTA BLDC INDOOR",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV72AB-GD-19-GIC24ITC3-WTA-BLDC-INDOOR_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "455d9605-e1eb-4ecf-9771-edb0ad8aa851",
+    "brand": "INVERTER PCB",
+    "title": "IFB-AC02IG4.RWP.141113",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_IFB-AC02IG4.RWP.141113_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "45733797-0b5e-41ec-9db3-ee7164cece38",
+    "brand": "INVERTER PCB",
+    "title": "INK-KF53GY-11D1",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_INK-KF53GY-11D1_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "45f62c24-841e-4d56-9622-6e382112138c",
+    "brand": "INVERTER PCB",
+    "title": "MIV50AP-YC-20 BLDC INV.IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50AP-YC-20-BLDC-INV.IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "4646e789-a82e-4c6b-ac23-2f68dec783bc",
+    "brand": "INVERTER AC",
+    "title": "FR50ED FRSP REV 1.0",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_FR50ED-FRSP-REV-1.0_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "4719f3b0-53d8-47d0-9ea9-db94db322af0",
+    "brand": "INVERTER AC",
+    "title": "YF50HV-3SECO-GM18-1 F1REV1.7 LLOYD AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_YF50HV-3SECO-GM18-1-F1REV1.7-LLOYD-AC-MOTO_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "4751603c-6b54-437f-949a-e0e30b88f982",
+    "brand": "WHIRLPOOL",
+    "title": "PCB05-470- WHIRLPOOL INV. IDU",
+    "mcu": "24C04",
+    "fileName": "EL_WHIRLPOOL_PCB05-470-WHIRLPOOL-INV.-IDU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "480490c6-cc82-4a0f-8490-30fd563c488c",
+    "brand": "INVERTER AC",
+    "title": "MITP50CM-3S-22 MITP5CM REV 1.3 18K3I-12F-ODU-AC-MEG2022 CARRIER AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MITP50CM-3S-22-MITP5CM-REV-1.3-18K3I-12F-O_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "4f975e78-e4e6-477e-aec3-838d425c0422",
+    "brand": "LG",
+    "title": "EAX64586601 LG BLDC INV.IDU",
+    "mcu": "24C08",
+    "fileName": "EL_LG_EAX64586601-LG-BLDC-INV.IDU_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "5bbc3644-65e8-45a7-b8b2-fbb077c798de",
+    "brand": "INVERTER AC",
+    "title": "MIV50AP-YC-19 VER 1.2 PANASONIC IDU BLDC",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV50AP-YC-19-VER-1.2-PANASONIC-IDU-BLDC_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "5bfbabf3-918a-4dc0-93fa-3a4a64023fce",
+    "brand": "INVERTER PCB",
+    "title": "MIV50AP-YC-19",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50AP-YC-19_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "61ed0fd3-049d-4371-93dd-da3c3066947c",
+    "brand": "MIDEA",
+    "title": "18K CMI IDU INV 3I 5I CM.3 MIDEA BLDC",
+    "mcu": "24C02",
+    "fileName": "EL_MIDEA_18K-CMI-IDU-INV-3I-5I-CM.3-MIDEA-BLDC_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "63e71e6a-80bc-41ed-b79e-bc270cd4598c",
+    "brand": "WHIRLPOOL",
+    "title": "F35AB-WP-3S F1 REV 1.6 WHIRLPOOL ODU BLDC",
+    "mcu": "24C04",
+    "fileName": "EL_WHIRLPOOL_F35AB-WP-3S-F1-REV-1.6-WHIRLPOOL-ODU-BLDC_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "65836edb-a945-4a42-88de-026e46680850",
+    "brand": "INVERTER PCB",
+    "title": "MIV50LI-TS BLDC INV.IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50LI-TS-BLDC-INV.IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "65982887-63ba-4f38-ac80-b6d23b0210e8",
+    "brand": "INVERTER PCB",
+    "title": "HITACHI AC MOTOR 04228100 INV. IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_HITACHI-AC-MOTOR-04228100-INV.-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "68b52b2e-4559-42f3-8dbd-5f1b8520f9af",
+    "brand": "INVERTER AC",
+    "title": "YF50GD-3S-WVB-23 F1 REV 1.7 GODREJ ODU(18K 3S SANYO SIC 18TTC3-WWB)",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_YF50GD-3S-WVB-23-F1-REV-1.7-GODREJ-ODU-18K_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "6f80d661-976b-4b71-ac36-263478070c59",
+    "brand": "ONIDA",
+    "title": "ONIDA SX-SA1-M37546",
+    "mcu": "24C02",
+    "fileName": "EL_ONIDA_ONIDA-SX-SA1-M37546_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "6f83d7a7-079c-4028-ba44-5e4b362b4f41",
+    "brand": "INVERTER PCB",
+    "title": "CE-KFR26G-BP2NY-AE.D.01.NP1-1 PG MOTOR INV. IDU",
+    "mcu": "24C08",
+    "fileName": "EL_INVERTER-PCB_CE-KFR26G-BP2NY-AE.D.01.NP1-1-PG-MOTOR-INV_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "6fbf6c77-55c7-4e5f-92d0-8a4d7e07a1ec",
+    "brand": "INVERTER PCB",
+    "title": "S KFN50PG 1 18 INV IDU BLDC BLOWER CROMA",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_S-KFN50PG-1-18-INV-IDU-BLDC-BLOWER-CROMA_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "715bec55-9447-4be1-b449-55684428e03a",
+    "brand": "WHIRLPOOL",
+    "title": "MIV50AB-WP-3S G19 INV.IDU",
+    "mcu": "24C02",
+    "fileName": "EL_WHIRLPOOL_MIV50AB-WP-3S-G19-INV.IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "7675cddb-c30a-43ea-b20a-2595218c0c48",
+    "brand": "INVERTER AC",
+    "title": "MIV50CH-10219 MIV35CH REV 1.3 AMSTERD IDU AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MIV50CH-10219-MIV35CH-REV-1.3-AMSTERD-IDU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "76e3292f-9e96-4f6c-bfe9-d97e20d390ae",
+    "brand": "INVERTER PCB",
+    "title": "LT1701 ODU V1.1 INV ODU",
+    "mcu": "24C08",
+    "fileName": "EL_INVERTER-PCB_LT1701-ODU-V1.1-INV-ODU_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "79a79bf4-2904-4be7-8c51-4bfbf214044e",
+    "brand": "INVERTER AC",
+    "title": "MITE72VT W4S",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MITE72VT-W4S_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "7acd6858-883d-4d87-a7c6-f9552ebe4062",
+    "brand": "LLOYD",
+    "title": "LLOYD INV. IDU BLDC RED BUTTON",
+    "mcu": "24C04",
+    "fileName": "EL_LLOYD_LLOYD-INV.-IDU-BLDC-RED-BUTTON_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "7b08c498-6bfd-433d-9f38-4fbb795db504",
+    "brand": "INVERTER PCB",
+    "title": "MIV50AB-G39 INV BLDC IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50AB-G39-INV-BLDC-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "7bd9211a-be5f-41e7-8e12-57b5c20e8855",
+    "brand": "INVERTER PCB",
+    "title": "GMCC511JF-A2(V-1) INV IDU",
+    "mcu": "24C08",
+    "fileName": "EL_INVERTER-PCB_GMCC511JF-A2-V-1-INV-IDU_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "7c047e92-337d-41e0-be32-04e3d7542075",
+    "brand": "INVERTER AC",
+    "title": "MIVR50AP-6S IDU BLDC BLOWER PANASONIC",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIVR50AP-6S-IDU-BLDC-BLOWER-PANASONIC_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "7d0877ea-7b45-4cef-b720-835158c64aaf",
+    "brand": "INVERTER PCB",
+    "title": "MIV50CM-5S[R32S] INV.BLDC IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50CM-5S-R32S-INV.BLDC-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "7f39e229-0450-4ef0-9e1a-99cc7a73ddc4",
+    "brand": "INVERTER AC",
+    "title": "FR50HV-3S-ECO-SY REV 1.0 AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_FR50HV-3S-ECO-SY-REV-1.0-AC-MOTOR_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "7fcf291f-119d-44b4-8f38-5565e1ada812",
+    "brand": "INVERTER AC",
+    "title": "MIV50AP-YU-3S-R IDU BLDC BLOWER PANASONIC",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV50AP-YU-3S-R-IDU-BLDC-BLOWER-PANASONIC_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "8047d7aa-802c-4792-941d-975ccfd1dc12",
+    "brand": "INVERTER AC",
+    "title": "MIV72CH-329",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV72CH-329_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "8106001d-3e5d-4b39-b2d6-175a0643f807",
+    "brand": "INVERTER PCB",
+    "title": "KFR-35W BP2N INV. ODU AC MOTOR",
+    "mcu": "24C16",
+    "fileName": "EL_INVERTER-PCB_KFR-35W-BP2N-INV.-ODU-AC-MOTOR_24C16_EEPROM.bin",
+    "size": 2048
+  },
+  {
+    "id": "834ed6d7-16c7-4c81-9624-a013077116f7",
+    "brand": "INVERTER PCB",
+    "title": "CE-KFR26GBP2N1Y",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_CE-KFR26GBP2N1Y_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "83c67949-8004-4116-9d3f-e2e42591e60f",
+    "brand": "INVERTER PCB",
+    "title": "IN-KFR26G-BP2NY-AB.D.11.NP1.1 PG MOTOR INV. IDU",
+    "mcu": "24C08",
+    "fileName": "EL_INVERTER-PCB_IN-KFR26G-BP2NY-AB.D.11.NP1.1-PG-MOTOR-INV_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "8456cbd9-c8e8-4e6d-90b3-47d9a94e45a1",
+    "brand": "INVERTER AC",
+    "title": "MIVR50HV 55CCV GM2",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIVR50HV-55CCV-GM2_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "846fca8a-1d18-4190-830e-f654b753a5a2",
+    "brand": "INVERTER PCB",
+    "title": "HITACHI BLDC MOTOR 04228000 INV.IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_HITACHI-BLDC-MOTOR-04228000-INV.IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "84793f02-bfff-4d12-b001-fc1792898f83",
+    "brand": "HITACHI",
+    "title": "04034800 HITACHI BLDC MOTOR INV.IDU",
+    "mcu": "24C02",
+    "fileName": "EL_HITACHI_04034800-HITACHI-BLDC-MOTOR-INV.IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "85674722-442d-4b44-90cb-90bc39432b8d",
+    "brand": "LLOYD",
+    "title": "MIVR50PG-DC MIVR50PG LLOYD IDU BLDC",
+    "mcu": "24C04",
+    "fileName": "EL_LLOYD_MIVR50PG-DC-MIVR50PG-LLOYD-IDU-BLDC_24C04_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "8674a319-8a28-4770-8542-783ea4e1958a",
+    "brand": "LG",
+    "title": "EBR85490206 EBR35907219-1.0 LG INV. IDU BLDC",
+    "mcu": "24C04",
+    "fileName": "EL_LG_EBR85490206-EBR35907219-1.0-LG-INV.-IDU-BL_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "86fbdfd3-0475-4075-a685-d2b20e0bb639",
+    "brand": "INVERTER PCB",
+    "title": "WGPID17014 V.1.5",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_WGPID17014-V.1.5_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "871644b9-5d0f-4276-a25d-423ddeaebe72",
+    "brand": "INVERTER PCB",
+    "title": "DC41-00252A",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_DC41-00252A_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "88e00969-8c18-4a88-a49f-dabdd5ee9b3a",
+    "brand": "HAIER",
+    "title": "HAIER INV. IDU AC PG MOTOR V9039801 HKQ01612Y10 0011800612Y-20191218-01-0260402683D-H",
+    "mcu": "24C04",
+    "fileName": "EL_HAIER_HAIER-INV.-IDU-AC-PG-MOTOR-V9039801-HKQ016_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "8a76fd44-749e-48f6-bc49-e1d05f8ca376",
+    "brand": "INVERTER AC",
+    "title": "MIV50AB-G37-REV1.2-PG",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV50AB-G37-REV1.2-PG_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "8b9addbb-9942-4907-b05c-6797722f42ad",
+    "brand": "AMBER",
+    "title": "AMBER 18K ODU BPL BLDC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_AMBER_AMBER-18K-ODU-BPL-BLDC-MOTOR_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "8c0cfc43-6104-4c29-ba70-6292f9c1a7ef",
+    "brand": "LLOYD",
+    "title": "MIV50LI MIV50LI REV 1.1 LLOYD IDU NON- INV AC PG MOTOR",
+    "mcu": "24C02",
+    "fileName": "EL_LLOYD_MIV50LI-MIV50LI-REV-1.1-LLOYD-IDU-NON-INV_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "9365a890-4e09-4e5b-880d-a8b69b12c493",
+    "brand": "INVERTER PCB",
+    "title": "1550982 B 20130727 PG MOTOR INV.IDU",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_1550982-B-20130727-PG-MOTOR-INV.IDU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "93a28a3f-add7-4426-a3ae-800f7e054027",
+    "brand": "INVERTER PCB",
+    "title": "GT24C32@MIVR50AB-21-4W (PRO) IDU",
+    "mcu": "24C32",
+    "fileName": "EL_INVERTER-PCB_GT24C32-MIVR50AB-21-4W-PRO-IDU_24C32_EEPROM.bin",
+    "size": 4096
+  },
+  {
+    "id": "9585679e-282b-4819-98ba-a7851c60c1fb",
+    "brand": "INVERTER PCB",
+    "title": "WAC50VT L REV1.1 C2416",
+    "mcu": "24C16",
+    "fileName": "EL_INVERTER-PCB_WAC50VT-L-REV1.1-C2416_24C16_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "98db5ea9-c97c-42b1-9796-c743837d7342",
+    "brand": "PANASONIC",
+    "title": "MITE50AP-LU-3S-RN MITE50AP-RS REV1.1 PANASONIC ODU BLDC ONLY",
+    "mcu": "24C04",
+    "fileName": "EL_PANASONIC_MITE50AP-LU-3S-RN-MITE50AP-RS-REV1.1-PANAS_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "9999a8cd-20a3-4adf-b773-3b150d7d0ff9",
+    "brand": "GODREJ",
+    "title": "GWC12 GODREJ WINDOW NON INV. BLDC",
+    "mcu": "24C02",
+    "fileName": "EL_GODREJ_GWC12-GODREJ-WINDOW-NON-INV.-BLDC_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "9b1c21ee-d75b-4acb-b24f-648e52dfb590",
+    "brand": "BLUESTAR",
+    "title": "GRJ863-A2 V1 M863F2BBJV4 BLUE STAR INV. IDU BLDC 24C2 GRN PCB WITH IONISER HEALTH 2TR",
+    "mcu": "24C02",
+    "fileName": "EL_BLUESTAR_GRJ863-A2-V1-M863F2BBJV4-BLUE-STAR-INV.-ID_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "9bd4ee52-0ed4-4434-8516-a78bbb01d804",
+    "brand": "INVERTER AC",
+    "title": "MIVR50BP-23 IDU BLDC BLOWER MARQ",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIVR50BP-23-IDU-BLDC-BLOWER-MARQ_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "9fa7f9e2-dc4b-4491-a288-7d93ec84e723",
+    "brand": "INVERTER PCB",
+    "title": "AC02I96.RGC.1309",
+    "mcu": "24C08",
+    "fileName": "EL_INVERTER-PCB_AC02I96.RGC.1309_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5",
+    "brand": "INVERTER PCB",
+    "title": "GRJ870-A V1 PG MOTOR (DIP) INV.IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_GRJ870-A-V1-PG-MOTOR-DIP-INV.IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-1",
+    "brand": "INVERTER PCB",
+    "title": "GRJ870-A V2 PG MOTOR (SMD) INV.IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_GRJ870-A-V2-PG-MOTOR-SMD-INV.IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-2",
+    "brand": "INVERTER PCB",
+    "title": "MIV35AB-G19 INV. BLDC IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV35AB-G19-INV.-BLDC-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-3",
+    "brand": "INVERTER PCB",
+    "title": "MIV50AP-YP-19",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV50AP-YP-19_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-4",
+    "brand": "INVERTER PCB",
+    "title": "MIV72AP-WS-20 INV.BLDC IDU",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MIV72AP-WS-20-INV.BLDC-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-5",
+    "brand": "VOLTAS",
+    "title": "GODREJ VOLTAS INDOOR BOARD. BPG.A.RP(PG).SF",
+    "mcu": "24C04",
+    "fileName": "EL_VOLTAS_GODREJ-VOLTAS-INDOOR-BOARD.-BPG.A.RP-PG-.S_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-6",
+    "brand": "INVERTER PCB",
+    "title": "CE-KFR70GW-Y-9VT2.D.01.NP2-1",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_CE-KFR70GW-Y-9VT2.D.01.NP2-1_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-7",
+    "brand": "HAIER",
+    "title": "V12634 HAIRE INV ODU",
+    "mcu": "24C04",
+    "fileName": "EL_HAIER_V12634-HAIRE-INV-ODU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-8",
+    "brand": "INVERTER PCB",
+    "title": "E207143 BL2 INV IDU",
+    "mcu": "24C08",
+    "fileName": "EL_INVERTER-PCB_E207143-BL2-INV-IDU_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-9",
+    "brand": "INVERTER PCB",
+    "title": "CE-KFR26G-Y-AF.D.01.NP-1 PG INV IDU",
+    "mcu": "24C08",
+    "fileName": "EL_INVERTER-PCB_CE-KFR26G-Y-AF.D.01.NP-1-PG-INV-IDU_24C08_EEPROM.bin",
+    "size": 1024
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-10",
+    "brand": "INVERTER PCB",
+    "title": "LG EAX35907219",
+    "mcu": "24C16",
+    "fileName": "EL_INVERTER-PCB_LG-EAX35907219_24C16_EEPROM.bin",
+    "size": 2048
+  },
+  {
+    "id": "a13169e3-741c-430b-a63c-677cab7cf4c5-11",
+    "brand": "DAIKIN",
+    "title": "93C56 EX13016-2 DAIKIN INV. PG IDU",
+    "mcu": "24C02",
+    "fileName": "EL_DAIKIN_93C56-EX13016-2-DAIKIN-INV.-PG-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "a1990990-1872-4dc4-a8e0-1d8a799a5250",
+    "brand": "HAIER",
+    "title": "HAIER INV. IDU BLDC 0011800613PB",
+    "mcu": "24C04",
+    "fileName": "EL_HAIER_HAIER-INV.-IDU-BLDC-0011800613PB_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "a235f2b9-5b62-415e-bffb-b0fffd0bd218",
+    "brand": "INVERTER PCB",
+    "title": "GRJ870-A-INDOOR-AC-MOTOR",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_GRJ870-A-INDOOR-AC-MOTOR_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "a235f2b9-5b62-415e-bffb-b0fffd0bd218-1",
+    "brand": "INVERTER PCB",
+    "title": "YMIVR50PG-22 INV.IDU BLDC",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_YMIVR50PG-22-INV.IDU-BLDC_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "a235f2b9-5b62-415e-bffb-b0fffd0bd218-2",
+    "brand": "INVERTER PCB",
+    "title": "MITE35DG-AB UNI ODU UNIT",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_MITE35DG-AB-UNI-ODU-UNIT_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "a394a027-b7ee-427f-b9f0-57eb392a9178",
+    "brand": "LG",
+    "title": "EBR8380EVA8901 EAX38328807 1.7 LG IDU AC MOTOR 24C07",
+    "mcu": "24C04",
+    "fileName": "EL_LG_EBR8380EVA8901-EAX38328807-1.7-LG-IDU-AC-M_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "a70f0387-3be5-4e61-a43c-84e316c87c11",
+    "brand": "INVERTER AC",
+    "title": "YMIVR50PG-22 MIVR50PG REV 1.0 KELVINATOR INV IDU BLDC BIG 18K 3S",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_YMIVR50PG-22-MIVR50PG-REV-1.0-KELVINATOR-I_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "a98c93db-41bf-4424-aa15-8e042c360aa5",
+    "brand": "INVERTER PCB",
+    "title": "MI18-22K-AB REV 1.4 PANASONIC INVERTER IDU BLDC",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_MI18-22K-AB-REV-1.4-PANASONIC-INVERTER-IDU_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "adfb72dd-7184-444d-8781-cc46facd8be2",
+    "brand": "INVERTER AC",
+    "title": "MITE35BS-AL MITE35BS REV 1.3 ODU BLDC",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MITE35BS-AL-MITE35BS-REV-1.3-ODU-BLDC_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "af1f6fd4-2166-43e3-b37f-3f9ac3716c57",
+    "brand": "LLOYD",
+    "title": "12160724AVBBP BP 4 QTW LLOYD(1TON) INV. IDU AC MOTOR 15K20K DIP",
+    "mcu": "24C04",
+    "fileName": "EL_LLOYD_12160724AVBBP-BP-4-QTW-LLOYD-1TON-INV.-IDU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "b5dc3e8c-41c5-470f-9c7e-884008f32718",
+    "brand": "INVERTER AC",
+    "title": "MIV50VT-W3S ACPG",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV50VT-W3S-ACPG_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "b69d2829-8c6a-4833-b3e0-01cee236cf03",
+    "brand": "INVERTER AC",
+    "title": "MITE50CH-00087 MITE50CH-F1 REV 1.0 AMSTERD ODU AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MITE50CH-00087-MITE50CH-F1-REV-1.0-AMSTERD_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "bcb40e6d-7fca-42f7-a080-b5a68eadbf48",
+    "brand": "INVERTER AC",
+    "title": "MIV3SBS-B3S-WF MIV72BS-B3S REV1.2 IDU AC PG MOTOR",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV3SBS-B3S-WF-MIV72BS-B3S-REV1.2-IDU-AC-P_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "c15c4c33-b2fc-4ca2-a79b-b68de501e14c",
+    "brand": "INVERTER PCB",
+    "title": "ACE24C04B YF50HV PCBF1 REV1.7 INV. ODU 3S AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_ACE24C04B-YF50HV-PCBF1-REV1.7-INV.-ODU-3S_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "c1ad0cb0-6a27-4d24-b8cb-275f2baecd78",
+    "brand": "INVERTER PCB",
+    "title": "HN58X2464 CC0009455C-2 04287300 INV ODU UVW MOTOR",
+    "mcu": "24C64",
+    "fileName": "EL_INVERTER-PCB_HN58X2464-CC0009455C-2-04287300-INV-ODU-UV_24C64_EEPROM.bin",
+    "size": 8192
+  },
+  {
+    "id": "c29826d9-1248-42e5-b6ca-2a7bd4125bb4",
+    "brand": "INVERTER AC",
+    "title": "MIV41VT-3S PUS15KEE001U MIV50AB-VT IDU AC MOTOR",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV41VT-3S-PUS15KEE001U-MIV50AB-VT-IDU-AC_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "c318df8a-a0ff-47cd-8104-daf4397d9d87",
+    "brand": "LLOYD",
+    "title": "MIVR72HV-3SECO-GM MIVR50HV-AC REV 1.0 LLOYD IDU AC MOTOR",
+    "mcu": "24C02",
+    "fileName": "EL_LLOYD_MIVR72HV-3SECO-GM-MIVR50HV-AC-REV-1.0-LLOY_24C02_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "cab4518e-2563-4cd0-b734-6a63ab7b74cb",
+    "brand": "INVERTER AC",
+    "title": "MIV50AB-G39 REV 1.3 MIV50VT-W3S(DC) IDU BLDC PUSK18KEE054U",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV50AB-G39-REV-1.3-MIV50VT-W3S-DC-IDU-BLD_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "cb7533d1-03c0-46ae-97e4-77c3e9f0a51e",
+    "brand": "INVERTER AC",
+    "title": "WACR50EZ-Q",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_WACR50EZ-Q_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "cd81029a-8b51-43cd-9aa2-39f814a118a3",
+    "brand": "INVERTER AC",
+    "title": "MIVR50GD IDU BLDC BLOWER GODREJ",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIVR50GD-IDU-BLDC-BLOWER-GODREJ_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "cddb30a7-16c3-4c6a-bc6e-1738f5ca7488",
+    "brand": "LLOYD",
+    "title": "MIV35HV-3S-PRE MIV72HV-3S-19 REV 1.3 LLOYD INV IDU AC MOTOR",
+    "mcu": "24C02",
+    "fileName": "EL_LLOYD_MIV35HV-3S-PRE-MIV72HV-3S-19-REV-1.3-LLOYD_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "d12e3920-d5e0-4e9c-b957-918dc5f94d6c",
+    "brand": "INVERTER AC",
+    "title": "MITE50BS-AL OUTDOOR DC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MITE50BS-AL-OUTDOOR-DC-MOTOR_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "d1b42439-f6f9-4c50-aba2-889bceac8476",
+    "brand": "INVERTER PCB",
+    "title": "REV 1.6 F35AP-AD-20 BLDC ODU",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_REV-1.6-F35AP-AD-20-BLDC-ODU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "d1fc3a73-0a64-4ae2-a903-5983d6b9603d",
+    "brand": "INVERTER PCB",
+    "title": "HAIREINVBLDC",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_HAIREINVBLDC_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "d913d86c-0faa-440f-96db-ef450f388d41",
+    "brand": "INVERTER AC",
+    "title": "MITE41VT-3S PUS15KEE003U MITE35DG-AB REV 1.4 ODU AC MOTOR",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MITE41VT-3S-PUS15KEE003U-MITE35DG-AB-REV-1_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "da1a0dc1-1928-456c-8309-20d4bc59d915",
+    "brand": "INVERTER AC",
+    "title": "MIV50LI REV. 1.1 MIV50ED IDU AC MOTOR DEANYX",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV50LI-REV.-1.1-MIV50ED-IDU-AC-MOTOR-DEAN_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "dd318597-049a-415f-a389-b625958a450f",
+    "brand": "INVERTER PCB",
+    "title": "TL-32GGFT7021-A010024A",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_TL-32GGFT7021-A010024A_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "dd91e63a-5288-4ee9-b1e9-31b7e66a94d0",
+    "brand": "LLOYD",
+    "title": "YMIVR50HV-3SHC-GM18 MIVR50HV-DC-23 LLOYD IDU BIG BLDC",
+    "mcu": "24C02",
+    "fileName": "EL_LLOYD_YMIVR50HV-3SHC-GM18-MIVR50HV-DC-23-LLOYD-I_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "e015aa22-5706-49f3-bed8-a984807b3bcd",
+    "brand": "PANASONIC",
+    "title": "F50AP-AD-20S F1 REV 1.6 PANASONIC INVERTER ODU AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_PANASONIC_F50AP-AD-20S-F1-REV-1.6-PANASONIC-INVERTER_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "e37439a4-4be4-4f76-a4c5-6a9319c7c527",
+    "brand": "INVERTER AC",
+    "title": "YF35BS-B3S-WF-F1-REV1.7",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_YF35BS-B3S-WF-F1-REV1.7_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "e54fe18d-b48d-47b7-93a9-3987826c84cd",
+    "brand": "INVERTER AC",
+    "title": "MITE50HV",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_MITE50HV_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "e9728bc6-6f19-4d78-a4b0-e43e761ee3b1",
+    "brand": "DAIKIN",
+    "title": "WAC50ED-DK-L REV 1.2 DAIKIN WINDOW INVERTER IDU AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_DAIKIN_WAC50ED-DK-L-REV-1.2-DAIKIN-WINDOW-INVERTE_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "ea27b565-b0fb-4ba6-997f-d60d27f28508",
+    "brand": "LLOYD",
+    "title": "MIVR50HV-DC-23(LLOYD DC INDOOR ) PROGRAME",
+    "mcu": "24C02",
+    "fileName": "EL_LLOYD_MIVR50HV-DC-23-LLOYD-DC-INDOOR-PROGRAME_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "eeff8d16-1c94-4f90-8a06-426a8868987a",
+    "brand": "INVERTER PCB",
+    "title": "AC MOTAR ODU GKH50IDA-03.PCB CC0009455C-2",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-PCB_AC-MOTAR-ODU-GKH50IDA-03.PCB-CC0009455C-2_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "f1c522f3-67ab-49fc-a0c2-31b19ceb9741",
+    "brand": "INVERTER PCB",
+    "title": "LLOYD NON INV BLDC INU",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_LLOYD-NON-INV-BLDC-INU_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "f4abb906-16af-4a84-ac61-c60d17efaeea",
+    "brand": "INVERTER PCB",
+    "title": "MITE50AP-R MITE49BS-B3S 0DU AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_MITE50AP-R-MITE49BS-B3S-0DU-AC-MOTOR_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "f631f433-ba26-460e-b5c1-34ca66ebdc5b",
+    "brand": "INVERTER PCB",
+    "title": "KORYOINV24C02",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-PCB_KORYOINV24C02_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "f78c8b36-dd2d-45eb-b4a2-10ea3b05b504",
+    "brand": "INVERTER AC",
+    "title": "MIV72HV-3S-19 REV1.3 LLOYD EEPROM DATA",
+    "mcu": "24C02",
+    "fileName": "EL_INVERTER-AC_MIV72HV-3S-19-REV1.3-LLOYD-EEPROM-DATA_24C02_EEPROM.bin",
+    "size": 256
+  },
+  {
+    "id": "f8fc6a50-ab89-41b5-911a-6d027935c924",
+    "brand": "INVERTER AC",
+    "title": "F35AB-19 F1 REV 1.7 ODU AC MOTOR",
+    "mcu": "24C04",
+    "fileName": "EL_INVERTER-AC_F35AB-19-F1-REV-1.7-ODU-AC-MOTOR_24C04_EEPROM.bin",
+    "size": 512
+  },
+  {
+    "id": "fea186ff-ea59-40c4-bb6e-0e3a085439c0",
+    "brand": "PANASONIC",
+    "title": "PANASONIC INVERTER IDU BLDC MIV50AP-YC-20I ACRA73C64250-AN",
+    "mcu": "24C02",
+    "fileName": "EL_PANASONIC_PANASONIC-INVERTER-IDU-BLDC-MIV50AP-YC-20I_24C02_EEPROM.bin",
+    "size": 256
+  }
+]

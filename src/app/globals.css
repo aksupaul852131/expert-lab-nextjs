@@ -5941,3 +5941,202 @@ button, input, select, textarea {
     justify-content: space-between;
   }
 }
+
+/* Order Confirmed Card (.el-confirm-*) */
+.el-confirm-card {
+  max-width: 740px;
+  margin: 0 auto 64px;
+  background: #ffffff;
+  border: 1px solid var(--el-border);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 14px 36px rgba(6, 24, 10, 0.06);
+  animation: elAdmTabIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.el-confirm-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.el-confirm-badge {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: rgba(22, 163, 74, 0.14);
+  border: 1px solid rgba(22, 163, 74, 0.28);
+  color: #15803d;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.el-confirm-title {
+  margin: 0 0 4px;
+  font-family: var(--el-heading-font);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--el-dark);
+}
+
+.el-confirm-sub {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--el-muted);
+}
+
+.el-confirm-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.el-confirm-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  background: #f6faf7;
+  border: 1px solid var(--el-border);
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.el-confirm-chip span {
+  color: var(--el-muted);
+  font-weight: 600;
+}
+
+.el-confirm-chip strong,
+.el-confirm-chip code {
+  color: var(--el-dark);
+  font-family: var(--el-mono);
+  font-weight: 700;
+}
+
+.el-confirm-dl-box {
+  background: #f8fbf8;
+  border: 1px solid var(--el-border);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.el-confirm-dl-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.el-confirm-dl-head h3 {
+  margin: 0;
+  font-family: var(--el-heading-font);
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--el-dark);
+}
+
+.el-confirm-ttl {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--el-accent);
+  background: rgba(134, 239, 172, 0.25);
+  border: 1px solid rgba(17, 75, 38, 0.15);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.el-confirm-dl-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.el-confirm-dl-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: #ffffff;
+  border: 1px solid var(--el-border);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.el-confirm-dl-file {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
+.el-confirm-dl-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(17, 75, 38, 0.08);
+  color: var(--el-accent);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.el-confirm-dl-name-wrap {
+  min-width: 0;
+  flex: 1;
+}
+
+.el-confirm-dl-name {
+  font-family: var(--el-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--el-dark);
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+.el-confirm-dl-note {
+  font-size: 11.5px;
+  color: var(--el-muted);
+  margin-top: 2px;
+}
+
+.el-confirm-dl-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.el-confirm-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+@media (max-width: 580px) {
+  .el-confirm-card {
+    padding: 18px 16px;
+    border-radius: 16px;
+  }
+  .el-confirm-dl-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .el-confirm-dl-btn {
+    width: 100%;
+    text-align: center;
+  }
+  .el-confirm-actions > * {
+    flex: 1;
+    text-align: center;
+  }
+}

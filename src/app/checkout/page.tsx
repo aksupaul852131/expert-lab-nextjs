@@ -136,27 +136,63 @@ export default function CheckoutPage() {
       <div className="el-container" style={{ maxWidth: 1040 }}>
 
         {confirmed ? (
-          <div className="el-card" style={{ padding: 28, maxWidth: 720, margin: '0 auto 64px' }}>
-            <div className="el-success-banner">
-              <div className="el-success-check">&#10004;</div>
+          <div className="el-confirm-card">
+            <div className="el-confirm-head">
+              <div className="el-confirm-badge" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
               <div>
-                <div style={{ fontWeight: 800, fontSize: 17 }}>Order Confirmed</div>
-                <div style={{ fontSize: 13 }}>
-                  Reference: <strong>{confirmed.orderId}</strong> &middot; {confirmed.paymentId} &middot; Receipt sent to <strong>{confirmed.email}</strong>
-                </div>
+                <h2 className="el-confirm-title">Order Confirmed</h2>
+                <p className="el-confirm-sub">
+                  Payment verified. A copy of your receipt &amp; download links has been sent to <strong>{confirmed.email}</strong>.
+                </p>
               </div>
             </div>
-            <h3 style={{ margin: '18px 0 10px' }}>Your Firmware Downloads (Valid 24 Hours)</h3>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-              {confirmed.downloads.map((d, idx) => (
-                <a key={idx} href={d.url} className="el-download-link">
-                  <span>{d.name}</span>
-                  <strong>Download &rarr;</strong>
-                </a>
-              ))}
+
+            <div className="el-confirm-meta">
+              <div className="el-confirm-chip">
+                <span>Order ID</span>
+                <strong>{confirmed.orderId}</strong>
+              </div>
+              <div className="el-confirm-chip">
+                <span>Payment ID</span>
+                <code>{confirmed.paymentId}</code>
+              </div>
             </div>
-            <div style={{ marginTop: 20 }}>
+
+            <div className="el-confirm-dl-box">
+              <div className="el-confirm-dl-head">
+                <h3>Your Firmware Downloads</h3>
+                <span className="el-confirm-ttl">Valid 24 Hours</span>
+              </div>
+              <div className="el-confirm-dl-list">
+                {confirmed.downloads.map((d, idx) => (
+                  <div key={idx} className="el-confirm-dl-row">
+                    <div className="el-confirm-dl-file">
+                      <div className="el-confirm-dl-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                          <polyline points="14 2 14 8 20 8" />
+                        </svg>
+                      </div>
+                      <div className="el-confirm-dl-name-wrap">
+                        <div className="el-confirm-dl-name">{d.name}</div>
+                        <div className="el-confirm-dl-note">Verified archive file &middot; Instant download</div>
+                      </div>
+                    </div>
+                    <a href={d.url} className="el-btn el-btn-primary el-btn-sm el-confirm-dl-btn">
+                      Download &darr;
+                    </a>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="el-confirm-actions">
               <Link href="/" className="el-btn el-btn-primary">Back to Catalog</Link>
+              <Link href="/my-account" className="el-btn el-btn-outline">View My Account</Link>
             </div>
           </div>
         ) : cart.length === 0 ? (

@@ -24,61 +24,76 @@ const PROGRAMMERS = [
 
 export default function SoftwarePage() {
   return (
-    <main className="el-main el-page-main">
+    <main className="el-page-main">
       <div className="el-container">
-        <div className="el-page-header" style={{ paddingTop: 32 }}>
-          <h1>Flashing Software &amp; Programmers</h1>
+        <div className="el-page-header">
+          <h1>Flashing Software &amp; <span className="el-hero-accent">Programmers</span></h1>
           <p>Official vendor utilities and hardware programmers for writing MCU &amp; EEPROM files.</p>
         </div>
 
         <div className="el-steps-grid" style={{ marginBottom: 40 }}>
           <div className="el-step-card">
-            <div className="el-step-num">1</div>
-            <h3>Download Software</h3>
+            <div className="el-sw-step-head">
+              <span className="el-step-badge">1</span>
+              <h3>Download Software</h3>
+            </div>
             <p>Install the official utility matching your MCU or EEPROM chip.</p>
           </div>
           <div className="el-step-card">
-            <div className="el-step-num">2</div>
-            <h3>Select Hardware</h3>
+            <div className="el-sw-step-head">
+              <span className="el-step-badge">2</span>
+              <h3>Select Hardware</h3>
+            </div>
             <p>Connect E2 Lite, XDS100v2, J-Link, CH341A, or XGecu T48.</p>
           </div>
           <div className="el-step-card">
-            <div className="el-step-num">3</div>
-            <h3>Flash Firmware</h3>
+            <div className="el-sw-step-head">
+              <span className="el-step-badge">3</span>
+              <h3>Flash Firmware</h3>
+            </div>
             <p>Backup your original IC first, then load &amp; verify our archive file.</p>
           </div>
         </div>
 
-        <div className="el-sw-grid" style={{ marginBottom: 48 }}>
+        <div className="el-software-grid">
           {SOFTWARE_LIST.map((sw) => (
             <div key={sw.name} className="el-sw-card">
               <div className="el-sw-top">
-                <img src={sw.logo} alt={sw.vendor} className="el-sw-logo" />
+                <div className="el-sw-icon">
+                  <img src={sw.logo} alt={sw.vendor} className="el-sw-logo-img" />
+                </div>
                 <div>
                   <h3>{sw.name}</h3>
-                  <span>{sw.vendor} · {sw.mcus}</span>
+                  <span className="el-sw-sub">{sw.vendor}</span>
                 </div>
               </div>
-              <a href={sw.url} target="_blank" rel="noopener noreferrer" className="el-sw-dl-btn">
-                <span>Download</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
-              </a>
+              <div className="el-sw-footer">
+                <span className="el-sw-tag">{sw.mcus}</span>
+                <a href={sw.url} target="_blank" rel="noopener noreferrer" className="el-btn el-btn-dark el-btn-sm">
+                  <span>Download</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                </a>
+              </div>
             </div>
           ))}
         </div>
 
-        <h2 style={{ fontSize: 22, fontWeight: 800, marginBottom: 18 }}>Supported Programmer Hardware</h2>
-        <div className="el-hw-grid" style={{ marginBottom: 64 }}>
-          {PROGRAMMERS.map((hw) => (
-            <div key={hw.name} className="el-hw-card">
-              <div className="el-hw-img-wrap">
-                <img src={hw.img} alt={hw.name} />
+        <section className="el-hw-section">
+          <h2 style={{ fontSize: 22, fontWeight: 800, marginBottom: 18 }}>Supported Programmer Hardware</h2>
+          <div className="el-hw-grid">
+            {PROGRAMMERS.map((hw) => (
+              <div key={hw.name} className="el-hw-card">
+                <div className="el-hw-thumb">
+                  <img src={hw.img} alt={hw.name} className="el-hw-photo" />
+                </div>
+                <div className="el-hw-body">
+                  <h4>{hw.name}</h4>
+                  <p className="el-hw-chips">{hw.chips}</p>
+                </div>
               </div>
-              <h4>{hw.name}</h4>
-              <p>{hw.chips}</p>
-            </div>
-          ))}
-        </div>
+            ))}
+          </div>
+        </section>
       </div>
     </main>
   );

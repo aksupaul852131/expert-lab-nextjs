@@ -45,73 +45,98 @@ export default function UploadPage() {
   };
 
   return (
-    <main className="el-main el-page-main">
+    <main className="el-page-main">
       <div className="el-container">
-        <div className="el-page-header" style={{ paddingTop: 32 }}>
-          <h1>Contribute &amp; Archive</h1>
+        <div className="el-page-header">
+          <h1>Contribute &amp; <span className="el-hero-accent">Archive</span></h1>
           <p>Submit unlocked EEPROM or MCU reads and explore our 2-year collection timeline.</p>
         </div>
 
-        <div className="el-upload-layout" style={{ marginBottom: 48 }}>
-          <form className="el-card" style={{ padding: 28 }} onSubmit={simulateUpload}>
-            <div className="el-form-group">
-              <label htmlFor="elUpFileName">File Name</label>
-              <input id="elUpFileName" type="text" className="el-input" placeholder="e.g. MITE72PG REV1.4 24C04 EEPROM" value={fileName} onChange={(e) => setFileName(e.target.value)} required />
+        <div className="el-upload-layout">
+          <form className="el-upload-card-full" onSubmit={simulateUpload}>
+            <div className="el-upload-fields-row">
+              <div className="el-form-group">
+                <label htmlFor="elUpFileName">File Name</label>
+                <input id="elUpFileName" type="text" className="el-input" placeholder="e.g. MITE72PG REV1.4 24C04 EEPROM" value={fileName} onChange={(e) => setFileName(e.target.value)} required />
+              </div>
+              <div className="el-form-group">
+                <label htmlFor="elUpBrand">Brand Name</label>
+                <input id="elUpBrand" type="text" className="el-input" placeholder="e.g. VOLTAS, LG, DAIKIN" value={brandName} onChange={(e) => setBrandName(e.target.value)} required />
+              </div>
             </div>
-            <div className="el-form-group">
-              <label htmlFor="elUpBrand">Brand Name</label>
-              <input id="elUpBrand" type="text" className="el-input" placeholder="e.g. VOLTAS, LG, DAIKIN" value={brandName} onChange={(e) => setBrandName(e.target.value)} required />
-            </div>
-            <label className="el-dropzone" style={{ cursor: 'pointer' }}>
+
+            <label className="el-dropzone" style={{ cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
               <input type="file" accept=".bin,.hex,.rom,.mot,.eep" style={{ display: 'none' }} onChange={(e) => handleFilePick(e.target.files?.[0] ?? null)} />
-              <strong>{selectedFile ? selectedFile.name : 'Drag & drop EEPROM or MCU file here'}</strong>
-              <span>or click to browse (.BIN, .HEX, .ROM, .MOT, .EEP · Max 5 MB)</span>
+              <span className="el-dropzone-title">{selectedFile ? selectedFile.name : 'Drag & drop EEPROM or MCU file here'}</span>
+              <span className="el-dropzone-sub">or click to browse (.BIN, .HEX, .ROM, .MOT, .EEP · Max 5 MB)</span>
             </label>
+
             {progress > 0 && (
-              <div style={{ margin: '14px 0', background: 'var(--el-surface)', borderRadius: 999, overflow: 'hidden', height: 10 }}>
-                <div style={{ width: `${progress}%`, height: '100%', background: 'var(--el-accent)', transition: 'width 0.15s' }} />
+              <div className="el-progress-wrap">
+                <div className="el-progress-track">
+                  <div className="el-progress-fill" style={{ width: `${progress}%` }} />
+                </div>
+                <div className="el-progress-meta">
+                  <span>{progress < 100 ? 'Validating...' : 'Complete'}</span>
+                  <span>{progress}%</span>
+                </div>
               </div>
             )}
-            {errorMsg && <div className="el-alert el-alert-error">{errorMsg}</div>}
-            {statusMsg && <div className="el-alert el-alert-success">{statusMsg}</div>}
-            <button type="submit" className="el-btn el-btn-primary" style={{ width: '100%', marginTop: 14 }}>
+
+            {errorMsg && <div className="el-alert el-alert-error" style={{ marginTop: 14 }}>{errorMsg}</div>}
+            {statusMsg && <div className="el-success-box" style={{ marginTop: 14 }}>{statusMsg}</div>}
+
+            <button type="submit" className="el-btn el-btn-primary" style={{ width: '100%', marginTop: 18 }}>
               Upload Firmware
             </button>
           </form>
 
-          <aside className="el-card" style={{ padding: 26 }}>
-            <h3 style={{ margin: '0 0 10px' }}>Archive &amp; Disclaimer</h3>
-            <p style={{ fontSize: 14, color: 'var(--el-muted)', lineHeight: 1.65 }}>
-              Most files in this catalog are user-contributed alongside dumps read in our lab. Expert Lab is not responsible for the contents or outcome of user-submitted reads — always backup your original IC and verify Chip ID before flashing.
-            </p>
-            <ul style={{ marginTop: 14, paddingLeft: 18, fontSize: 13.5, lineHeight: 1.8 }}>
-              <li>Formats: .BIN, .HEX, .ROM, .MOT, .EEP</li>
-              <li>Max file size: 5 MB</li>
-              <li>Only upload unlocked / tested reads</li>
-            </ul>
+          <aside className="el-upload-aside">
+            <div className="el-archive-card">
+              <div className="el-archive-top">
+                <span className="el-archive-pill">Archive &amp; Disclaimer</span>
+              </div>
+              <p className="el-archive-desc">
+                Most files in this catalog are user-contributed alongside dumps read in our lab. Expert Lab is not responsible for the contents or outcome of user-submitted reads — always backup your original IC and verify Chip ID before flashing.
+              </p>
+              <ul className="el-archive-list">
+                <li><span className="el-arch-chk">&#10003;</span> Formats: .BIN, .HEX, .ROM, .MOT, .EEP</li>
+                <li><span className="el-arch-chk">&#10003;</span> Max file size: 5 MB</li>
+                <li><span className="el-arch-chk">&#10003;</span> Only upload unlocked / tested reads</li>
+              </ul>
+            </div>
           </aside>
         </div>
 
-        <section className="el-timeline-section" style={{ marginBottom: 64 }}>
-          <div className="el-timeline-head">
+        <section className="el-doc-section">
+          <div className="el-doc-head">
             <h2>2-Year Archive Journey</h2>
             <p>From 0 files two years ago to a verified community &amp; lab archive.</p>
           </div>
-          <div className="el-timeline-track">
-            <div className="el-tl-item">
-              <span className="el-tl-year">2 Years Ago</span>
-              <h4>Started from 0</h4>
-              <p>Began reading &amp; archiving inverter AC EEPROMs on our repair bench.</p>
+          <div className="el-zig-timeline">
+            <div className="el-zig-row">
+              <div className="el-zig-side">
+                <strong>2 Years Ago</strong>
+                <p>Started from 0 files reading inverter AC EEPROMs on our repair bench.</p>
+              </div>
+              <span className="el-zig-dot" />
+              <div className="el-zig-side" />
             </div>
-            <div className="el-tl-item">
-              <span className="el-tl-year">Year 1</span>
-              <h4>Multi-Brand Expansion</h4>
-              <p>Added Voltas, Bluestar, Haier, Godrej, LG, and Whirlpool PCB dumps.</p>
+            <div className="el-zig-row">
+              <div className="el-zig-side" />
+              <span className="el-zig-dot" />
+              <div className="el-zig-side">
+                <strong>Year 1 — Expansion</strong>
+                <p>Added Voltas, Bluestar, Haier, Godrej, LG, and Whirlpool PCB dumps.</p>
+              </div>
             </div>
-            <div className="el-tl-item">
-              <span className="el-tl-year">Today</span>
-              <h4>Expert Lab Archive</h4>
-              <p>Organized repository with checksum verification and 24-hour delivery.</p>
+            <div className="el-zig-row">
+              <div className="el-zig-side">
+                <strong>Today — Expert Lab</strong>
+                <p>Organized repository with checksum verification and 24-hour delivery.</p>
+              </div>
+              <span className="el-zig-dot" />
+              <div className="el-zig-side" />
             </div>
           </div>
         </section>

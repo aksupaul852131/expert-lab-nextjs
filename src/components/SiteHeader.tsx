@@ -166,12 +166,12 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
 
             <button
               type="button"
-              className="el-mobile-menu-btn"
+              className="el-hamburger-btn"
               onClick={() => setMobileMenuOpen(true)}
               aria-label="Open menu"
               aria-expanded={mobileMenuOpen}
             >
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
                 <line x1="3" y1="6" x2="21" y2="6" />
                 <line x1="3" y1="12" x2="21" y2="12" />
                 <line x1="3" y1="18" x2="21" y2="18" />
@@ -183,7 +183,7 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
 
       {/* Mobile Search Overlay */}
       <div
-        className={`el-overlay el-search-overlay ${mobileSearchOpen ? 'is-open' : ''}`}
+        className={`el-overlay el-search-overlay ${mobileSearchOpen ? 'open is-open' : ''}`}
         role="dialog"
         aria-modal="true"
         aria-hidden={!mobileSearchOpen}
@@ -231,30 +231,34 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
         </div>
       </div>
 
-      {/* Mobile Full-Screen Navigation Drawer */}
-      <div className={`el-mobile-drawer ${mobileMenuOpen ? 'open' : ''}`} aria-hidden={!mobileMenuOpen}>
-        <div className="el-mobile-drawer-head">
+      {/* Mobile Navigation Drawer */}
+      <div
+        className={`el-drawer-backdrop ${mobileMenuOpen ? 'open' : ''}`}
+        onClick={() => setMobileMenuOpen(false)}
+      />
+      <aside className={`el-mobile-nav-drawer ${mobileMenuOpen ? 'open' : ''}`} role="dialog" aria-modal="true" aria-label="Mobile navigation" aria-hidden={!mobileMenuOpen}>
+        <div className="el-drawer-header">
           <span className="el-brand">
-            <img src="/assets/logo.png" alt="Expert Lab" className="el-brand-logo" width={28} height={28} />
+            <img src="/assets/logo.png" alt="Expert Lab" className="el-brand-logo" width={32} height={32} />
             <span>Expert Lab</span>
           </span>
           <button type="button" className="el-close-btn" onClick={() => setMobileMenuOpen(false)} aria-label="Close menu">
             &times;
           </button>
         </div>
-        <nav className="el-mobile-nav-list" aria-label="Mobile navigation">
-          <Link href="/" className="el-mobile-nav-link">Catalog</Link>
-          <Link href="/software" className="el-mobile-nav-link">Software</Link>
-          <Link href="/upload" className="el-mobile-nav-link">Upload</Link>
-          <Link href="/how-it-works" className="el-mobile-nav-link">How It Works</Link>
-          <Link href="/admin" className="el-mobile-nav-link">Admin Panel</Link>
+        <nav className="el-mobile-nav-list" aria-label="Mobile menu">
+          <Link href="/" className={`el-mobile-nav-link ${pathname === '/' ? 'active' : ''}`}>Catalog</Link>
+          <Link href="/software" className={`el-mobile-nav-link ${pathname === '/software' ? 'active' : ''}`}>Software</Link>
+          <Link href="/upload" className={`el-mobile-nav-link ${pathname === '/upload' ? 'active' : ''}`}>Upload</Link>
+          <Link href="/how-it-works" className={`el-mobile-nav-link ${pathname === '/how-it-works' ? 'active' : ''}`}>How It Works</Link>
+          <Link href="/admin" className={`el-mobile-nav-link ${pathname === '/admin' ? 'active' : ''}`}>Admin Panel</Link>
         </nav>
-        <div className="el-mobile-drawer-foot">
+        <div className="el-mobile-nav-footer">
           <Link href="/my-account" className="el-btn el-btn-primary" style={{ width: '100%' }}>
             {userName ? 'My Account' : 'Login'}
           </Link>
         </div>
-      </div>
+      </aside>
     </>
   );
 }

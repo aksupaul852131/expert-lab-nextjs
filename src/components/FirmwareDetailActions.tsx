@@ -1,15 +1,21 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import type { FirmwareItem } from '@/lib/types';
 import { useCart } from './CartContext';
 
 export default function FirmwareDetailActions({ item }: { item: FirmwareItem }) {
-  const { addToCart, buyNow } = useCart();
+  const { cart, addToCart, buyNow } = useCart();
   const [shareOpen, setShareOpen] = useState(false);
   const [copied, setCopied] = useState(false);
+  const inCart = cart.some((c) => c.id === item.id);
+  const [shareUrl, setShareUrl] = useState(item.url);
+  const [canNativeShare, setCanNativeShare] = useState(false);
 
-  const shareUrl = typeof window !== 'undefined' ? window.location.href : item.url;
+  useEffect(() => {
+    setShareUrl(window.location.href);
+    setCanNativeShare(typeof navigator !== 'undefined' && typeof navigator.share === 'function');
+  }, []);
   const shareTitle = `${item.brand} — ${item.title}`;
   const shareText = `${shareTitle}\nFile: ${item.fileName}\n${shareUrl}`;
   const encText = encodeURIComponent(`${shareTitle} (${item.fileName}) `);
@@ -39,10 +45,15 @@ export default function FirmwareDetailActions({ item }: { item: FirmwareItem }) 
     <>
       <div className="el-buy-actions">
         <button type="button" className="el-btn el-btn-primary" style={{ width: '100%' }} onClick={() => buyNow(item)}>
-          Access Archive — ₹{item.priceInr}
+          Download
         </button>
-        <button type="button" className="el-btn el-btn-outline" style={{ width: '100%' }} onClick={() => addToCart(item)}>
-          Add to Cart
+        <button
+          type="button"
+          className={`el-btn el-btn-outline ${inCart ? 'is-added' : ''}`}
+          style={{ width: '100%' }}
+          onClick={() => addToCart(item, inCart ? 0 : 460)}
+        >
+          {inCart ? '✓ Added to Cart' : 'Add to Cart'}
         </button>
         <button type="button" className="el-btn el-btn-outline el-share-trigger" onClick={handleShareClick}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -137,7 +148,7 @@ export default function FirmwareDetailActions({ item }: { item: FirmwareItem }) 
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
               <span>{copied ? 'Copied to Clipboard!' : 'Copy Link & File Name'}</span>
             </button>
-            {typeof navigator !== 'undefined' && typeof navigator.share === 'function' && (
+            {canNativeShare && (
               <button
                 type="button"
                 className="el-share-action-btn is-outline"

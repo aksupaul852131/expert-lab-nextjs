@@ -121,18 +121,15 @@ export default function CheckoutPage() {
   };
 
   return (
-    <main className="el-main el-page-main">
-      <div className="el-container" style={{ maxWidth: 1040 }}>
-        <nav className="el-breadcrumb" aria-label="Breadcrumb" style={{ paddingTop: 28 }}>
-          <Link href="/">Catalog</Link>
-          <span>/</span>
-          <span className="el-breadcrumb-current">Checkout</span>
-        </nav>
-
-        <div className="el-page-header" style={{ paddingTop: 8 }}>
+    <main className="el-page-main">
+      <div className="el-page-header">
+        <div className="el-container" style={{ maxWidth: 1040 }}>
           <h1>Secure Checkout</h1>
           <p>Instant Razorpay payment (UPI, Cards, NetBanking) with immediate 24-hour download links.</p>
         </div>
+      </div>
+
+      <div className="el-container" style={{ maxWidth: 1040 }}>
 
         {confirmed ? (
           <div className="el-card" style={{ padding: 28, maxWidth: 720, margin: '0 auto 64px' }}>

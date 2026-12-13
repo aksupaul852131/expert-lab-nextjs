@@ -8,12 +8,15 @@ export const metadata: Metadata = {
 
 export default function HowItWorksPage() {
   return (
-    <main className="el-main el-page-main">
-      <div className="el-container">
-        <div className="el-page-header" style={{ paddingTop: 32 }}>
+    <main className="el-page-main">
+      <div className="el-page-header">
+        <div className="el-container">
           <h1>How Expert Lab Works</h1>
           <p>Search by PCB board or IC part number, access the archive, and flash safely.</p>
         </div>
+      </div>
+
+      <div className="el-container">
 
         <div className="el-steps-grid" style={{ marginBottom: 40 }}>
           <div className="el-step-card">

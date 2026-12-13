@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import type { FirmwareItem } from '@/lib/types';
@@ -18,7 +18,7 @@ function badgeClass(catSlug: string) {
 
 export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }) {
   const searchParams = useSearchParams();
-  const { addToCart } = useCart();
+  const { cart, addToCart } = useCart();
 
   const initialCat = searchParams.get('cat') === 'eeprom-data' ? 'eeprom-data' : 'mcu-data';
   const [activeCat, setActiveCat] = useState<'mcu-data' | 'eeprom-data'>(initialCat);
@@ -34,7 +34,8 @@ export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [currentPage, setCurrentPage] = useState(1);
   const [searchQuery, setSearchQuery] = useState('');
-  const [twinkleIdx, setTwinkleIdx] = useState(-1);
+  const [brandScrollX, setBrandScrollX] = useState(0);
+  const brandsSectionRef = useRef<HTMLElement | null>(null);
   const perPage = 12;
 
   useEffect(() => {
@@ -46,14 +47,54 @@ export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }
   }, [searchParams]);
 
   useEffect(() => {
-    const total = STAR_ROWS[0].length + STAR_ROWS[1].length;
-    let timer: ReturnType<typeof setTimeout>;
-    const tick = () => {
-      setTwinkleIdx(Math.floor(Math.random() * total));
-      timer = setTimeout(tick, 650 + Math.random() * 900);
+    let rafId = 0;
+    const updateScrollSync = () => {
+      rafId = 0;
+      const el = brandsSectionRef.current;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      const vh = window.innerHeight || 800;
+      const raw = (vh - rect.top) / (vh + rect.height);
+      const clamped = Math.max(0, Math.min(1, raw));
+      // Scroll down -> moves right (+); Scroll up -> moves left (-)
+      const offset = Number(((clamped - 0.5) * 180).toFixed(1));
+      setBrandScrollX(offset);
     };
-    timer = setTimeout(tick, 500);
-    return () => clearTimeout(timer);
+
+    const onScroll = () => {
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(updateScrollSync);
+      }
+    };
+
+    updateScrollSync();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      if (rafId) window.cancelAnimationFrame(rafId);
+    };
+  }, []);
+
+  useEffect(() => {
+    const els = Array.from(document.querySelectorAll('[data-reveal]'));
+    if (!els.length) return;
+    if (typeof IntersectionObserver === 'undefined') {
+      els.forEach((el) => el.classList.add('is-inview'));
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-inview');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
   }, []);
 
   const brands = useMemo(() => [...new Set(catalog.map((i) => i.brand).filter(Boolean))].sort(), [catalog]);
@@ -108,23 +149,6 @@ export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }
   return (
     <main>
       <section className="el-hero-center">
-        <div className="el-hero-bg-art" aria-hidden="true">
-          <svg viewBox="0 0 1200 420" fill="none" preserveAspectRatio="xMaxYMid slice">
-            <path d="M740 70 H880 L920 110 H1180 M760 150 H860 L900 190 H1180 M720 250 H870 L910 290 H1180 M680 330 H840 L880 370 H1180" stroke="#4ade80" strokeOpacity="0.2" strokeWidth="2" strokeLinecap="round" />
-            <path d="M880 20 V70 M980 20 V110 M1060 20 V150 M940 290 V400 M1040 290 V400" stroke="#4ade80" strokeOpacity="0.14" strokeWidth="2" strokeLinecap="round" />
-            <g fill="#9ca3af" fillOpacity="0.45">
-              <rect x="920" y="96" width="5" height="14" /><rect x="934" y="96" width="5" height="14" /><rect x="948" y="96" width="5" height="14" /><rect x="962" y="96" width="5" height="14" /><rect x="976" y="96" width="5" height="14" /><rect x="990" y="96" width="5" height="14" /><rect x="1004" y="96" width="5" height="14" /><rect x="1018" y="96" width="5" height="14" />
-              <rect x="920" y="230" width="5" height="14" /><rect x="934" y="230" width="5" height="14" /><rect x="948" y="230" width="5" height="14" /><rect x="962" y="230" width="5" height="14" /><rect x="976" y="230" width="5" height="14" /><rect x="990" y="230" width="5" height="14" /><rect x="1004" y="230" width="5" height="14" /><rect x="1018" y="230" width="5" height="14" />
-              <rect x="892" y="122" width="14" height="5" /><rect x="892" y="136" width="14" height="5" /><rect x="892" y="150" width="14" height="5" /><rect x="892" y="164" width="14" height="5" /><rect x="892" y="178" width="14" height="5" /><rect x="892" y="192" width="14" height="5" /><rect x="892" y="206" width="14" height="5" />
-              <rect x="1038" y="122" width="14" height="5" /><rect x="1038" y="136" width="14" height="5" /><rect x="1038" y="150" width="14" height="5" /><rect x="1038" y="164" width="14" height="5" /><rect x="1038" y="178" width="14" height="5" /><rect x="1038" y="192" width="14" height="5" /><rect x="1038" y="206" width="14" height="5" />
-            </g>
-            <rect x="906" y="110" width="132" height="120" rx="12" fill="#0b2413" stroke="#4ade80" strokeOpacity="0.4" strokeWidth="2" />
-            <rect x="916" y="120" width="112" height="100" rx="8" stroke="#4ade80" strokeOpacity="0.18" strokeWidth="1" />
-            <circle cx="928" cy="132" r="4" fill="#86efac" fillOpacity="0.65" />
-            <text x="972" y="176" textAnchor="middle" fill="#86efac" fillOpacity="0.55" fontFamily="JetBrains Mono, monospace" fontSize="22" fontWeight="700">MCU</text>
-          </svg>
-        </div>
-
         <div className="el-container el-hero-center-inner">
           <div className="el-hero-copy">
             <h1>Search <span className="el-hero-accent">Firmware</span></h1>
@@ -260,7 +284,7 @@ export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }
                     <span className="el-card-ext">.{item.fileFormat}</span>
                     <McuChipSvg mcu={item.mcu} uid={item.id} size="md" />
                   </Link>
-                  <div className="el-card-body">
+                  <div className="el-card-body el-card-body-row">
                     <div className="el-card-main">
                       <div className="el-card-board">{item.brand}</div>
                       <h2 className="el-card-title">
@@ -272,23 +296,22 @@ export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }
                         <span className="el-spec-tag">{filesCount} file{filesCount > 1 ? 's' : ''}</span>
                       </div>
                     </div>
-                    <div className="el-card-footer">
-                      <Link href={item.url} className="el-btn el-btn-primary el-card-detail-btn">
-                        <span>View Details</span>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
-                      </Link>
-                      <div className="el-card-actions">
-                        <button
-                          type="button"
-                          className="el-btn el-btn-outline el-btn-icon"
-                          onClick={() => addToCart(item)}
-                          aria-label="Add to Cart"
-                          title="Add to Cart"
-                        >
-                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="21" r="1" /><circle cx="19" cy="21" r="1" /><path d="M1 1h4l2.4 12.4a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H16" /><path d="M12 3v6M9 6h6" /></svg>
-                        </button>
-                      </div>
-                    </div>
+                    <button
+                      type="button"
+                      className={`el-btn el-btn-outline el-btn-icon el-card-cart-btn ${cart.some((c) => c.id === item.id) ? 'is-added' : ''}`}
+                      onClick={() => {
+                        const alreadyInCart = cart.some((c) => c.id === item.id);
+                        addToCart(item, alreadyInCart ? 0 : 460);
+                      }}
+                      aria-label={cart.some((c) => c.id === item.id) ? 'In Cart' : 'Add to Cart'}
+                      title={cart.some((c) => c.id === item.id) ? 'In Cart' : 'Add to Cart'}
+                    >
+                      {cart.some((c) => c.id === item.id) ? (
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                      ) : (
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="21" r="1" /><circle cx="19" cy="21" r="1" /><path d="M1 1h4l2.4 12.4a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H16" /><path d="M12 3v6M9 6h6" /></svg>
+                      )}
+                    </button>
                   </div>
                 </article>
               );
@@ -333,7 +356,7 @@ export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }
           </nav>
         )}
 
-        <div className="el-upload-cta">
+        <div className="el-upload-cta el-reveal" data-reveal>
           <div>
             <h2>Have a verified EEPROM or MCU dump?</h2>
             <p>Share your tested firmware file with Expert Lab technicians.</p>
@@ -341,7 +364,7 @@ export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }
           <Link href="/upload" className="el-btn el-btn-primary">Upload Firmware</Link>
         </div>
 
-        <section className="el-appliance-section" aria-label="Supported Appliances">
+        <section className="el-appliance-section el-reveal" data-reveal aria-label="Supported Appliances">
           <div className="el-appliance-head">
             <h2>Appliance PCB Coverage</h2>
             <p>Firmware &amp; EEPROM solutions across major home &amp; industrial appliance boards.</p>
@@ -381,35 +404,39 @@ export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }
           </div>
         </section>
 
-        <section className="el-brands-bubble-section" aria-label="Available Brands">
+        <section ref={brandsSectionRef} className="el-brands-bubble-section el-reveal" data-reveal aria-label="Available Brands">
           <div className="el-appliance-head" style={{ textAlign: 'center' }}>
             <h2>Supported Brands</h2>
-            <p>Click any brand to filter verified firmware files.</p>
+            <p>Verified PCB &amp; controller firmware across major appliance manufacturers.</p>
           </div>
           <div className="el-star-cluster">
-            {STAR_ROWS.map((row, rowIdx) => (
-              <div key={rowIdx} className="el-star-row">
-                {row.map((brandName, colIdx) => {
-                  const dist = Math.abs(colIdx - 5.5);
-                  const variant = dist <= 1.6 ? 'el-gbubble-high' : dist <= 3.6 ? 'el-gbubble-mid' : 'el-gbubble-low';
-                  const globalIdx = rowIdx * STAR_ROWS[0].length + colIdx;
-                  return (
-                    <button
-                      key={brandName}
-                      type="button"
-                      className={`el-brand-text-bubble ${variant} ${twinkleIdx === globalIdx ? 'is-twinkling' : ''}`}
-                      onClick={() => {
-                        setActiveBrand(brandName);
-                        setCurrentPage(1);
-                        document.getElementById('elCatalogGrid')?.scrollIntoView({ behavior: 'smooth' });
-                      }}
-                    >
-                      <span>{brandName}</span>
-                    </button>
-                  );
-                })}
-              </div>
-            ))}
+            {STAR_ROWS.map((row, rowIdx) => {
+              const rowX = rowIdx === 1 ? brandScrollX + 55 : brandScrollX;
+              return (
+                <div
+                  key={rowIdx}
+                  className="el-star-row"
+                  style={{
+                    transform: `translate3d(${rowX}px, 0, 0)`,
+                    transition: 'transform 0.16s cubic-bezier(0.22, 1, 0.36, 1)',
+                    willChange: 'transform',
+                  }}
+                >
+                  {row.map((brandName, colIdx) => {
+                    const dist = Math.abs(colIdx - 5.5);
+                    const variant = dist <= 1.6 ? 'el-gbubble-high' : dist <= 3.6 ? 'el-gbubble-mid' : 'el-gbubble-low';
+                    return (
+                      <span
+                        key={brandName}
+                        className={`el-brand-text-bubble ${variant}`}
+                      >
+                        <span>{brandName}</span>
+                      </span>
+                    );
+                  })}
+                </div>
+              );
+            })}
           </div>
         </section>
       </section>

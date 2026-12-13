@@ -10,7 +10,7 @@ const CART_KEY = 'expert_lab_cart';
 
 interface CartContextValue {
   cart: FirmwareItem[];
-  addToCart: (item: FirmwareItem) => void;
+  addToCart: (item: FirmwareItem, delayMs?: number) => void;
   removeFromCart: (id: string) => void;
   clearCart: () => void;
   openCart: () => void;
@@ -53,13 +53,15 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  const addToCart = (item: FirmwareItem) => {
-    if (cart.some((c) => c.id === item.id)) {
-      setIsCartOpen(true);
-      return;
+  const addToCart = (item: FirmwareItem, delayMs = 460) => {
+    if (!cart.some((c) => c.id === item.id)) {
+      persist([...cart, item]);
     }
-    persist([...cart, item]);
-    setIsCartOpen(true);
+    if (delayMs > 0) {
+      setTimeout(() => setIsCartOpen(true), delayMs);
+    } else {
+      setIsCartOpen(true);
+    }
   };
 
   const removeFromCart = (id: string) => {

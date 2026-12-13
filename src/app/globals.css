@@ -19,26 +19,26 @@ Text Domain: expert-lab
   --el-text: #2f3e32;
   --el-muted: #536957;
   --el-on-dark: #f4fbf4;
-  --el-accent: #067a02;
-  --el-accent-bright: #08ab02;
-  --el-grad-primary: linear-gradient(135deg, #08ab02 0%, #067a02 100%);
+  --el-accent: #114b26;
+  --el-accent-bright: #166534;
+  --el-grad-primary: linear-gradient(135deg, #166534 0%, #114b26 100%);
   --el-grad-dark: linear-gradient(135deg, #17271a 0%, #0e1710 100%);
   --el-grad-hero: linear-gradient(135deg, #eaf8ea 0%, #f9fcf9 55%, #e3f6e3 100%);
   --el-grad-surface: linear-gradient(145deg, #eff9ef 0%, #dff3df 100%);
   --el-grad-cta: linear-gradient(135deg, #e4f7e4 0%, #f4fbf4 100%);
   --el-grad-footer: linear-gradient(180deg, #0f1e12 0%, #070d08 100%);
   --el-mint: #c2f8be;
-  --el-info: #067a02;
+  --el-info: #114b26;
   --el-info-bg: #c2f8be;
   --el-eeprom: #0f5f4c;
   --el-eeprom-bg: #dcf7ee;
-  --el-success: #067a02;
+  --el-success: #114b26;
   --el-success-bg: #dcfce7;
   --el-success-border: #9be7a4;
   --el-razorpay: #0b2d5c;
   --el-razorpay-hover: #123e7a;
   --el-overlay-bg: rgba(14, 23, 16, 0.56);
-  --el-shadow-card: 0 12px 28px rgba(8, 171, 2, 0.08);
+  --el-shadow-card: 0 12px 28px rgba(17, 75, 38, 0.08);
   --el-shadow-modal: 0 24px 56px rgba(14, 23, 16, 0.24);
   --el-radius-card: 12px;
   --el-radius-control: 10px;
@@ -631,33 +631,26 @@ button, input, select, textarea {
   position: relative;
   overflow: visible;
   z-index: 30;
-  padding: 64px 0 48px;
-  background: radial-gradient(circle at 80% 30%, #123c20 0%, #092011 50%, #051109 100%);
-  border-bottom: 1px solid rgba(134, 239, 172, 0.16);
+  padding: 56px 0 44px;
+  background: radial-gradient(circle at 50% 0%, #e4f7e4 0%, #f4fbf4 55%, #ffffff 100%);
+  border-bottom: 1px solid var(--el-border);
 }
 
 .el-hero-bg-art {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  opacity: 0.9;
-}
-
-.el-hero-bg-art svg {
-  width: 100%;
-  height: 100%;
+  display: none;
 }
 
 .el-hero-center-inner {
   position: relative;
   z-index: 35;
   margin: 0 auto;
+  text-align: center;
 }
 
 .el-hero-copy {
-  text-align: left;
-  max-width: 640px;
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto;
 }
 
 .el-hero-center h1 {
@@ -665,7 +658,7 @@ button, input, select, textarea {
   font-family: var(--el-heading-font);
   font-size: clamp(32px, 4.5vw, 50px);
   font-weight: 800;
-  color: #ffffff;
+  color: var(--el-dark);
   letter-spacing: -0.035em;
   line-height: 1.08;
   text-wrap: balance;
@@ -674,12 +667,12 @@ button, input, select, textarea {
 }
 
 .el-hero-accent {
-  color: #86efac;
+  color: var(--el-accent);
 }
 
 .el-hero-subline {
   margin: 0 0 20px;
-  color: rgba(244, 251, 244, 0.78);
+  color: var(--el-muted);
   font-size: 16px;
   font-weight: 500;
 }
@@ -687,28 +680,33 @@ button, input, select, textarea {
 .el-hero-features {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
-  gap: 20px;
-  flex-wrap: wrap;
-  margin-bottom: 32px;
-  font-size: 13.5px;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: nowrap;
+  margin-bottom: 26px;
+  font-size: 12.5px;
   font-weight: 600;
-  color: rgba(244, 251, 244, 0.9);
+  color: var(--el-dark);
 }
 
 .el-hero-feat {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+  padding: 4px 10px 4px 5px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid var(--el-border);
+  white-space: nowrap;
 }
 
 .el-feat-icon {
-  width: 28px;
-  height: 28px;
+  width: 22px;
+  height: 22px;
   border-radius: 999px;
-  background: rgba(134, 239, 172, 0.14);
-  border: 1px solid rgba(134, 239, 172, 0.3);
-  color: #86efac;
+  background: var(--el-success-bg);
+  border: 1px solid #bfe5bf;
+  color: var(--el-accent);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -722,7 +720,20 @@ button, input, select, textarea {
   }
   .el-hero-features {
     justify-content: center;
-    gap: 14px;
+    gap: 6px;
+    font-size: 11px;
+  }
+  .el-hero-feat {
+    gap: 4px;
+    padding: 3px 8px 3px 4px;
+  }
+  .el-feat-icon {
+    width: 18px;
+    height: 18px;
+  }
+  .el-feat-icon svg {
+    width: 11px;
+    height: 11px;
   }
 }
 
@@ -732,16 +743,24 @@ button, input, select, textarea {
   gap: 12px;
   height: 58px;
   padding: 0 10px 0 20px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(134, 239, 172, 0.32);
+  background: #ffffff;
+  border: 1.5px solid #cfe3cf;
   border-radius: var(--el-radius-pill);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
-  transition: border-color 0.25s var(--el-ease), background-color 0.25s var(--el-ease), box-shadow 0.25s var(--el-ease);
+  box-shadow: 0 12px 32px rgba(17, 75, 38, 0.08);
+  transition: border-color 0.25s var(--el-ease), box-shadow 0.25s var(--el-ease);
 }
 
 .el-google-search-bar:focus-within {
-  background: rgba(255, 255, 255, 0.13);
-  border-color: #9ef59b;
+  background: #ffffff;
+  border-color: var(--el-accent);
+  box-shadow: 0 14px 36px rgba(17, 75, 38, 0.14);
+}
+
+.el-search-icon {
+  color: var(--el-muted);
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
 }
 
 .el-google-search-input {
@@ -749,14 +768,15 @@ button, input, select, textarea {
   min-width: 0;
   height: 100%;
   border: none;
+  outline: none;
   background: transparent;
-  color: #ffffff;
+  color: var(--el-dark);
   font-size: 15.5px;
   font-weight: 600;
 }
 
 .el-google-search-input::placeholder {
-  color: rgba(244, 251, 244, 0.56);
+  color: #6b7d6f;
 }
 
 .el-adv-trigger {
@@ -767,8 +787,8 @@ button, input, select, textarea {
   padding: 0 18px;
   border-radius: var(--el-radius-pill);
   border: 0;
-  background: #9ef59b;
-  color: #07140b;
+  background: var(--el-dark);
+  color: #ffffff;
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
@@ -777,8 +797,17 @@ button, input, select, textarea {
 }
 
 .el-adv-trigger:hover {
-  background: #c2f8be;
+  background: var(--el-accent);
   transform: translateY(-1px);
+}
+
+.el-chips-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 18px;
 }
 
 .el-pill {
@@ -787,9 +816,9 @@ button, input, select, textarea {
   gap: 8px;
   padding: 9px 18px;
   border-radius: var(--el-radius-pill);
-  border: 1px solid rgba(134, 239, 172, 0.28);
-  background: rgba(255, 255, 255, 0.06);
-  color: rgba(244, 251, 244, 0.86);
+  border: 1px solid #cfe3cf;
+  background: #ffffff;
+  color: var(--el-dark);
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
@@ -797,15 +826,15 @@ button, input, select, textarea {
 }
 
 .el-pill:hover {
-  border-color: #9ef59b;
-  color: #ffffff;
+  border-color: var(--el-accent);
+  color: var(--el-accent);
   transform: translateY(-1px);
 }
 
 .el-pill.active {
-  background: #9ef59b;
-  color: #07140b;
-  border-color: #9ef59b;
+  background: var(--el-accent);
+  color: #ffffff;
+  border-color: var(--el-accent);
 }
 
 .el-google-search-wrap {
@@ -1202,6 +1231,48 @@ button, input, select, textarea {
   gap: 10px;
 }
 
+.el-card-body-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.el-card-body-row .el-card-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.el-card-body-row .el-card-specs {
+  margin-bottom: 0;
+}
+
+.el-card-cart-btn {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.el-btn.is-added {
+  background: var(--el-accent) !important;
+  color: #ffffff !important;
+  border-color: var(--el-accent) !important;
+  animation: el-cart-pop 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes el-cart-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.16); }
+  100% { transform: scale(1); }
+}
+
+.el-card-meta-note {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--el-muted);
+  font-family: var(--el-mono);
+}
+
 .el-card-detail-btn {
   flex: 1;
   height: 36px;
@@ -1217,7 +1288,49 @@ button, input, select, textarea {
   white-space: nowrap;
 }
 
-.el-catalog-grid.is-list .el-card-detail-btn {
+.el-catalog-grid.is-list .el-card-body-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.el-card-body-row .el-card-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.el-card-body-row .el-card-specs {
+  margin-bottom: 0;
+}
+
+.el-card-cart-btn {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.el-btn.is-added {
+  background: var(--el-accent) !important;
+  color: #ffffff !important;
+  border-color: var(--el-accent) !important;
+  animation: el-cart-pop 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes el-cart-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.16); }
+  100% { transform: scale(1); }
+}
+
+.el-card-meta-note {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--el-muted);
+  font-family: var(--el-mono);
+}
+
+.el-card-detail-btn {
   flex: 0 0 auto;
   padding: 0 16px;
 }
@@ -1750,7 +1863,7 @@ button, input, select, textarea {
 
 .el-pkg-file-row:hover {
   border-color: #bfe5bf;
-  box-shadow: 0 4px 12px rgba(6, 122, 2, 0.06);
+  box-shadow: 0 4px 12px rgba(17, 75, 38, 0.06);
 }
 
 .el-pkg-file-icon {
@@ -1764,7 +1877,7 @@ button, input, select, textarea {
 
 .el-pkg-file-icon.is-flash {
   background: #dcfce7;
-  color: #067a02;
+  color: #114b26;
 }
 
 .el-pkg-file-icon.is-eeprom {
@@ -1890,7 +2003,7 @@ button, input, select, textarea {
   padding: 4px 10px;
   border-radius: var(--el-radius-pill);
   background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%);
-  color: #067a02;
+  color: #114b26;
   border: 1px solid #86efac;
   font-size: 12px;
   font-weight: 800;
@@ -1908,6 +2021,13 @@ button, input, select, textarea {
   flex-direction: column;
   gap: 12px;
   margin-bottom: 20px;
+}
+
+.el-buy-actions .el-btn {
+  min-height: 52px;
+  padding: 14px 22px;
+  font-size: 15.5px;
+  font-weight: 700;
 }
 
 .el-buy-checklist {
@@ -2095,14 +2215,25 @@ button, input, select, textarea {
 
 /* Inner Pages */
 .el-page-main {
-  padding-bottom: 64px;
+  padding-bottom: 84px;
+}
+
+.el-single-page {
+  padding: 36px 0 88px;
+}
+
+@media (max-width: 640px) {
+  .el-single-page {
+    padding: 24px 0 64px;
+  }
 }
 
 .el-page-header {
-  padding: 40px 0 32px;
+  width: 100%;
+  padding: 44px 0 36px;
   border-bottom: 1px solid rgba(134, 239, 172, 0.16);
   background: radial-gradient(circle at 85% 20%, #123c20 0%, #092011 55%, #051109 100%);
-  margin-bottom: 36px;
+  margin-bottom: 40px;
 }
 
 .el-page-header h1 {
@@ -2784,7 +2915,7 @@ button, input, select, textarea {
   display: grid;
   place-items: center;
   margin: 0 auto 12px;
-  box-shadow: 0 8px 20px rgba(6, 122, 2, 0.22);
+  box-shadow: 0 8px 20px rgba(17, 75, 38, 0.22);
 }
 
 .el-dropzone-formats {
@@ -2999,7 +3130,7 @@ button, input, select, textarea {
   display: grid;
   place-items: center;
   z-index: 4;
-  box-shadow: 0 8px 20px rgba(6, 122, 2, 0.28);
+  box-shadow: 0 8px 20px rgba(17, 75, 38, 0.28);
 }
 
 .el-zig-row {
@@ -3074,7 +3205,7 @@ button, input, select, textarea {
 
 .el-zig-content:hover {
   transform: translateY(-4px) scale(1.01);
-  box-shadow: 0 18px 36px rgba(8, 171, 2, 0.12);
+  box-shadow: 0 18px 36px rgba(17, 75, 38, 0.12);
 }
 
 .el-zig-row.is-left .el-zig-content {
@@ -3388,7 +3519,7 @@ button, input, select, textarea {
 }
 
 .el-coupon-msg.is-success {
-  color: #067a02;
+  color: #114b26;
 }
 
 .el-coupon-msg.is-error {
@@ -3505,7 +3636,7 @@ button, input, select, textarea {
 .el-share-app-btn:hover {
   transform: translateY(-2px);
   border-color: #bfe5bf;
-  box-shadow: 0 6px 14px rgba(6, 122, 2, 0.08);
+  box-shadow: 0 6px 14px rgba(17, 75, 38, 0.08);
 }
 
 .el-share-app-ico {
@@ -3520,7 +3651,7 @@ button, input, select, textarea {
 .el-share-app-ico.is-wa { background: #16a34a; }
 .el-share-app-ico.is-tg { background: #0284c7; }
 .el-share-app-ico.is-x { background: #0f172a; }
-.el-share-app-ico.is-mail { background: #067a02; }
+.el-share-app-ico.is-mail { background: #114b26; }
 
 .el-share-actions {
   display: flex;
@@ -3602,7 +3733,7 @@ button, input, select, textarea {
   border-radius: 20px;
   padding: 32px;
   max-width: 860px;
-  margin: 0 auto 56px;
+  margin: 16px auto 80px;
   box-shadow: var(--el-shadow-card);
 }
 
@@ -3706,7 +3837,7 @@ button, input, select, textarea {
 }
 
 .el-coupon-msg.is-success {
-  color: #067a02;
+  color: #114b26;
 }
 
 .el-coupon-msg.is-error {
@@ -3823,7 +3954,7 @@ button, input, select, textarea {
 .el-share-app-btn:hover {
   transform: translateY(-2px);
   border-color: #bfe5bf;
-  box-shadow: 0 6px 14px rgba(6, 122, 2, 0.08);
+  box-shadow: 0 6px 14px rgba(17, 75, 38, 0.08);
 }
 
 .el-share-app-ico {
@@ -3838,7 +3969,7 @@ button, input, select, textarea {
 .el-share-app-ico.is-wa { background: #16a34a; }
 .el-share-app-ico.is-tg { background: #0284c7; }
 .el-share-app-ico.is-x { background: #0f172a; }
-.el-share-app-ico.is-mail { background: #067a02; }
+.el-share-app-ico.is-mail { background: #114b26; }
 
 .el-share-actions {
   display: flex;
@@ -4186,8 +4317,9 @@ button, input, select, textarea {
   flex-direction: column;
   align-items: center;
   gap: 14px;
-  padding: 16px 0;
-  overflow: hidden;
+  padding: 36px 0 44px;
+  overflow-x: clip;
+  overflow-y: visible;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000000 12%, #000000 88%, transparent 100%);
   mask-image: linear-gradient(to right, transparent 0%, #000000 12%, #000000 88%, transparent 100%);
 }
@@ -4210,6 +4342,7 @@ button, input, select, textarea {
   aspect-ratio: 1 / 1;
   border-radius: 999px;
   padding: 10px;
+  cursor: default;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -4231,17 +4364,17 @@ button, input, select, textarea {
 }
 
 .el-gbubble-high {
-  background: linear-gradient(135deg, #08ab02 0%, #067a02 100%);
+  background: linear-gradient(135deg, #166534 0%, #114b26 100%);
   color: #ffffff;
-  border-color: #067a02;
-  box-shadow: 0 12px 28px rgba(6, 122, 2, 0.28);
+  border-color: #114b26;
+  box-shadow: 0 12px 28px rgba(17, 75, 38, 0.28);
 }
 
 .el-gbubble-mid {
   background: linear-gradient(135deg, #b8f7b3 0%, #86efac 100%);
   color: #07140b;
   border-color: #6ee787;
-  box-shadow: 0 8px 20px rgba(8, 171, 2, 0.12);
+  box-shadow: 0 8px 20px rgba(17, 75, 38, 0.12);
 }
 
 .el-gbubble-low {
@@ -4344,6 +4477,35 @@ button, input, select, textarea {
 .el-scroll-top-btn:hover {
   transform: translateY(-2px) scale(1.04);
 }
+
+/* Scroll-Reveal Section & Staggered Card Animations */
+.el-reveal {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0) scale(0.985);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.el-reveal.is-inview {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.el-appliance-section .el-app-card {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0) scale(0.97);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s var(--el-ease), box-shadow 0.2s var(--el-ease);
+}
+
+.el-appliance-section.is-inview .el-app-card {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.el-appliance-section.is-inview .el-app-card:nth-child(1) { transition-delay: 40ms; }
+.el-appliance-section.is-inview .el-app-card:nth-child(2) { transition-delay: 130ms; }
+.el-appliance-section.is-inview .el-app-card:nth-child(3) { transition-delay: 220ms; }
+.el-appliance-section.is-inview .el-app-card:nth-child(4) { transition-delay: 310ms; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

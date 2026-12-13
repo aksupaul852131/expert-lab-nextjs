@@ -25,11 +25,14 @@ const PROGRAMMERS = [
 export default function SoftwarePage() {
   return (
     <main className="el-page-main">
-      <div className="el-container">
-        <div className="el-page-header">
+      <div className="el-page-header">
+        <div className="el-container">
           <h1>Flashing Software &amp; <span className="el-hero-accent">Programmers</span></h1>
           <p>Official vendor utilities and hardware programmers for writing MCU &amp; EEPROM files.</p>
         </div>
+      </div>
+
+      <div className="el-container">
 
         <div className="el-steps-grid" style={{ marginBottom: 40 }}>
           <div className="el-step-card">

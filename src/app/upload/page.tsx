@@ -46,11 +46,14 @@ export default function UploadPage() {
 
   return (
     <main className="el-page-main">
-      <div className="el-container">
-        <div className="el-page-header">
+      <div className="el-page-header">
+        <div className="el-container">
           <h1>Contribute &amp; <span className="el-hero-accent">Archive</span></h1>
           <p>Submit unlocked EEPROM or MCU reads and explore our 2-year collection timeline.</p>
         </div>
+      </div>
+
+      <div className="el-container">
 
         <div className="el-upload-layout">
           <form className="el-upload-card-full" onSubmit={simulateUpload}>

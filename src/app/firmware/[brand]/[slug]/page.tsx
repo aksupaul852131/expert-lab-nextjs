@@ -154,14 +154,16 @@ export default async function FirmwareDetailPage({ params }: { params: Promise<{
                       <span className="el-card-ext">.{rel.fileFormat}</span>
                       <McuChipSvg mcu={rel.mcu} uid={`rel_${rel.id}`} size="md" />
                     </Link>
-                    <div className="el-card-body">
-                      <div className="el-card-board">{rel.brand}</div>
-                      <h3 className="el-card-title"><Link href={rel.url}>{rel.title}</Link></h3>
-                      <div className="el-card-specs">
-                        <span className="el-spec-tag">{rel.mcu}</span>
-                        <span className="el-spec-tag">
-                          {rel.filesIncluded.length} file{rel.filesIncluded.length > 1 ? 's' : ''}
-                        </span>
+                    <div className="el-card-body el-card-body-row">
+                      <div className="el-card-main">
+                        <div className="el-card-board">{rel.brand}</div>
+                        <h3 className="el-card-title"><Link href={rel.url}>{rel.title}</Link></h3>
+                        <div className="el-card-specs">
+                          <span className="el-spec-tag">{rel.mcu}</span>
+                          <span className="el-spec-tag">
+                            {rel.filesIncluded.length} file{rel.filesIncluded.length > 1 ? 's' : ''}
+                          </span>
+                        </div>
                       </div>
                       <RelatedCardFooter item={rel} />
                     </div>

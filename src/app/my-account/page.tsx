@@ -76,12 +76,15 @@ function MyAccountInner() {
   };
 
   return (
-    <main className="el-main el-page-main">
-      <div className="el-container" style={{ maxWidth: 960 }}>
-        <div className="el-page-header" style={{ paddingTop: 32 }}>
+    <main className="el-page-main">
+      <div className="el-page-header">
+        <div className="el-container" style={{ maxWidth: 960 }}>
           <h1>My Account</h1>
           <p>Access your purchased firmware packages and 24-hour signed download links.</p>
         </div>
+      </div>
+
+      <div className="el-container" style={{ maxWidth: 960 }}>
 
         {loading ? (
           <div className="el-card" style={{ padding: 32, textAlign: 'center' }}>Loading account...</div>

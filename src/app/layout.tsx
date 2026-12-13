@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import { Inter, Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
-import { getCatalogItems } from '@/lib/catalog';
+import { getPublicCatalogItemsAsync } from '@/lib/catalog';
 import { getUserSession } from '@/lib/auth';
 import { CartProvider } from '@/components/CartContext';
 import SiteHeader from '@/components/SiteHeader';
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const catalog = getCatalogItems();
+  const catalog = await getPublicCatalogItemsAsync();
   const user = await getUserSession();
 
   return (
@@ -28,7 +28,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <CartProvider>
           <SiteHeader catalog={catalog} userName={user?.name ?? null} />
           {children}
-          <SiteFooter />
+          <SiteFooter userName={user?.name ?? null} />
         </CartProvider>
         <Script src="https://checkout.razorpay.com/v1/checkout.js" strategy="afterInteractive" />
       </body>

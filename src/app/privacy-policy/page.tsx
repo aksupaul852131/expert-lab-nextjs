@@ -21,7 +21,7 @@ export default function PrivacyPage() {
             <li><strong>Payments:</strong> Processed securely via Razorpay; we never store card or UPI credentials.</li>
           </ul>
           <h2>2. Contact</h2>
-          <p>For data deletion requests, email <strong>support@expertlab.in</strong>.</p>
+          <p>For data deletion requests, email <strong>dev.smartcare@gmail.com</strong>.</p>
         </article>
       </div>
     </main>

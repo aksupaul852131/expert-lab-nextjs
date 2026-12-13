@@ -1,7 +1,7 @@
 import crypto from 'crypto';
 import { NextResponse } from 'next/server';
 import { getAdminSession } from '@/lib/auth';
-import { getCatalogItems, saveCatalogItems } from '@/lib/catalog';
+import { addCatalogItem, deleteCatalogItem, getCatalogItemsAsync } from '@/lib/catalog';
 import type { FirmwareItem } from '@/lib/types';
 
 function slugify(input: string): string {
@@ -54,9 +54,7 @@ export async function POST(req: Request) {
       priceInr: Number(body.priceInr ?? (catSlug === 'eeprom-data' ? 99 : 299)),
     };
 
-    const catalog = getCatalogItems();
-    catalog.unshift(nextItem);
-    saveCatalogItems(catalog);
+    await addCatalogItem(nextItem);
     return NextResponse.json({ ok: true, item: nextItem });
   } catch {
     return NextResponse.json({ message: 'Failed to add firmware.' }, { status: 500 });
@@ -71,8 +69,7 @@ export async function DELETE(req: Request) {
   const id = searchParams.get('id') || '';
   if (!id) return NextResponse.json({ message: 'Missing firmware ID.' }, { status: 400 });
 
-  const catalog = getCatalogItems();
-  const filtered = catalog.filter((c) => c.id !== id);
-  saveCatalogItems(filtered);
-  return NextResponse.json({ ok: true, remaining: filtered.length });
+  await deleteCatalogItem(id);
+  const remaining = (await getCatalogItemsAsync()).length;
+  return NextResponse.json({ ok: true, remaining });
 }

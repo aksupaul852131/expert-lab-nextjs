@@ -22,8 +22,8 @@ export async function POST(req: Request) {
       return NextResponse.json({ ok, message: ok ? `Test email sent to ${to}` : 'SMTP delivery failed. Check credentials.' });
     }
 
-    const current = getSettings();
-    const updated = saveSettings({
+    const current = await getSettings();
+    const updated = await saveSettings({
       razorpayKeyId: String(body.razorpayKeyId ?? current.razorpayKeyId),
       razorpayKeySecret:
         body.razorpayKeySecret && body.razorpayKeySecret !== '••••••••'

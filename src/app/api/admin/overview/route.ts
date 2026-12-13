@@ -1,15 +1,15 @@
 import { NextResponse } from 'next/server';
 import { getAdminSession } from '@/lib/auth';
-import { getCatalogItems } from '@/lib/catalog';
+import { getCatalogItemsAsync } from '@/lib/catalog';
 import { getOrders, getSettings } from '@/lib/store';
 
 export async function GET() {
   const admin = await getAdminSession();
   if (!admin) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
 
-  const catalog = getCatalogItems();
-  const orders = getOrders();
-  const settings = getSettings();
+  const catalog = await getCatalogItemsAsync();
+  const orders = await getOrders();
+  const settings = await getSettings();
   const revenueInr = orders.reduce((sum, o) => sum + (o.totalInr || 0), 0);
 
   return NextResponse.json({

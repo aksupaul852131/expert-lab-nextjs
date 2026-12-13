@@ -51,7 +51,11 @@ export default function CheckoutPage() {
       const res = await fetch('/api/create-order', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ amountInr: payable, couponCode: appliedCoupon }),
+        body: JSON.stringify({
+          itemIds: cart.map((c) => c.id),
+          amountInr: payable,
+          couponCode: appliedCoupon,
+        }),
       });
       const order = await res.json();
       if (!res.ok || order.mode !== 'live' || !order.keyId || !window.Razorpay) {

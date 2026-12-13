@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
 export default function UploadPage() {
   const [fileName, setFileName] = useState('');
@@ -9,6 +9,28 @@ export default function UploadPage() {
   const [progress, setProgress] = useState(0);
   const [statusMsg, setStatusMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
+
+  useEffect(() => {
+    const rows = Array.from(document.querySelectorAll('.el-zig-row'));
+    if (!rows.length) return;
+    if (typeof IntersectionObserver === 'undefined') {
+      rows.forEach((r) => r.classList.add('is-visible'));
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: '0px 0px -20px 0px' }
+    );
+    rows.forEach((r) => io.observe(r));
+    return () => io.disconnect();
+  }, []);
 
   const handleFilePick = (file: File | null) => {
     setErrorMsg('');
@@ -117,29 +139,35 @@ export default function UploadPage() {
             <p>From 0 files two years ago to a verified community &amp; lab archive.</p>
           </div>
           <div className="el-zig-timeline">
-            <div className="el-zig-row">
-              <div className="el-zig-side">
-                <strong>2 Years Ago</strong>
-                <p>Started from 0 files reading inverter AC EEPROMs on our repair bench.</p>
-              </div>
-              <span className="el-zig-dot" />
-              <div className="el-zig-side" />
+            <div className="el-zig-traveler" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" /></svg>
             </div>
-            <div className="el-zig-row">
-              <div className="el-zig-side" />
+
+            <div className="el-zig-row is-right">
+              <div className="el-zig-year">2 Years Ago</div>
               <span className="el-zig-dot" />
-              <div className="el-zig-side">
-                <strong>Year 1 — Expansion</strong>
+              <div className="el-zig-content">
+                <h3>Started from 0</h3>
+                <p>Began reading &amp; archiving inverter AC EEPROMs on our repair bench.</p>
+              </div>
+            </div>
+
+            <div className="el-zig-row is-left">
+              <div className="el-zig-content">
+                <h3>Multi-Brand Expansion</h3>
                 <p>Added Voltas, Bluestar, Haier, Godrej, LG, and Whirlpool PCB dumps.</p>
               </div>
+              <span className="el-zig-dot" />
+              <div className="el-zig-year">Year 1</div>
             </div>
-            <div className="el-zig-row">
-              <div className="el-zig-side">
-                <strong>Today — Expert Lab</strong>
+
+            <div className="el-zig-row is-right">
+              <div className="el-zig-year">Today</div>
+              <span className="el-zig-dot" />
+              <div className="el-zig-content">
+                <h3>Expert Lab Archive</h3>
                 <p>Organized repository with checksum verification and 24-hour delivery.</p>
               </div>
-              <span className="el-zig-dot" />
-              <div className="el-zig-side" />
             </div>
           </div>
         </section>

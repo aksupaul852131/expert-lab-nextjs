@@ -9,7 +9,8 @@ export async function GET() {
     return NextResponse.json({ authenticated: false, orders: [] }, { status: 401 });
   }
   const now = Math.floor(Date.now() / 1000);
-  const orders = getOrdersByEmail(user.email).map((o) => ({
+  const rawOrders = await getOrdersByEmail(user.email);
+  const orders = rawOrders.map((o) => ({
     ...o,
     expired: now > o.expiresAt,
     items: o.items.map((it) => ({

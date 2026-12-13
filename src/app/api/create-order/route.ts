@@ -1,11 +1,31 @@
 import { NextResponse } from 'next/server';
+import { getCatalogItemsAsync } from '@/lib/catalog';
 import { getSettings } from '@/lib/store';
 
 export async function POST(req: Request) {
   try {
-    const body = (await req.json()) as { amountInr?: number };
-    const amountInr = Math.max(1, Math.round(Number(body.amountInr ?? 99)));
-    const settings = getSettings();
+    const body = (await req.json()) as { itemIds?: string[]; couponCode?: string; amountInr?: number };
+    const catalog = await getCatalogItemsAsync();
+    const itemIds = Array.isArray(body.itemIds) ? body.itemIds : [];
+
+    let amountInr = 0;
+    if (itemIds.length > 0) {
+      let subtotal = 0;
+      for (const id of itemIds) {
+        const fw = catalog.find((c) => c.id === id);
+        if (fw) subtotal += fw.priceInr;
+      }
+      if (subtotal <= 0) {
+        return NextResponse.json({ message: 'No valid catalog items in cart.' }, { status: 400 });
+      }
+      const coupon = (body.couponCode || '').trim().toUpperCase() === '10LAB';
+      const discount = coupon ? Math.round(subtotal * 0.1) : 0;
+      amountInr = Math.max(1, subtotal - discount);
+    } else {
+      amountInr = Math.max(1, Math.round(Number(body.amountInr ?? 99)));
+    }
+
+    const settings = await getSettings();
 
     if (!settings.razorpayKeyId || !settings.razorpayKeySecret) {
       return NextResponse.json({ message: 'Razorpay is not configured in Admin Settings.' }, { status: 400 });

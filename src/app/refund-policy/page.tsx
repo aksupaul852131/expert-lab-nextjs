@@ -17,7 +17,7 @@ export default function RefundPage() {
           <h2>1. Instant Digital Delivery</h2>
           <p>All files are delivered digitally immediately after payment via Razorpay and remain active for <strong>24 hours</strong>.</p>
           <h2>2. Non-Refundable Digital Goods</h2>
-          <p>Orders are generally non-refundable once download access is granted, except in cases of corrupted/unreadable archives or duplicate charges verified by <strong>support@expertlab.in</strong> within 48 hours.</p>
+          <p>Orders are generally non-refundable once download access is granted, except in cases of corrupted/unreadable archives or duplicate charges verified by <strong>dev.smartcare@gmail.com</strong> within 48 hours.</p>
         </article>
       </div>
     </main>

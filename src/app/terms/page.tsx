@@ -25,7 +25,7 @@ export default function TermsPage() {
             <li>Verify exact PCB revision, IC part number, pinout, and checksum prior to flashing.</li>
           </ul>
           <h2>4. Intellectual Property &amp; Takedown</h2>
-          <p>Please see our <Link href="/dmca" style={{ color: 'var(--el-accent)', fontWeight: 700 }}>DMCA &amp; Takedown Policy</Link> or contact <strong>support@expertlab.in</strong>.</p>
+          <p>Please see our <Link href="/dmca" style={{ color: 'var(--el-accent)', fontWeight: 700 }}>DMCA &amp; Takedown Policy</Link> or contact <strong>dev.smartcare@gmail.com</strong>.</p>
         </article>
       </div>
     </main>

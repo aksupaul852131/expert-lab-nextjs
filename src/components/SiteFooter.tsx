@@ -2,12 +2,17 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
-export default function SiteFooter() {
+export default function SiteFooter({ userName }: { userName?: string | null }) {
+  const pathname = usePathname();
   const [scrollPct, setScrollPct] = useState(0);
   const [showTop, setShowTop] = useState(false);
 
+  const isStandaloneAuth = pathname.startsWith('/admin') || (pathname === '/my-account' && !userName);
+
   useEffect(() => {
+    if (isStandaloneAuth) return;
     const onScroll = () => {
       const doc = document.documentElement;
       const max = Math.max(1, doc.scrollHeight - doc.clientHeight);
@@ -18,7 +23,11 @@ export default function SiteFooter() {
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
     return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+  }, [isStandaloneAuth]);
+
+  if (isStandaloneAuth) {
+    return null;
+  }
 
   return (
     <>
@@ -54,7 +63,7 @@ export default function SiteFooter() {
 
             <div className="el-footer-wordmark-col">
               <div className="el-footer-big-brand">Expert Lab</div>
-              <span className="el-footer-big-sub">support@expertlab.in</span>
+              <span className="el-footer-big-sub">dev.smartcare@gmail.com</span>
             </div>
           </div>
 

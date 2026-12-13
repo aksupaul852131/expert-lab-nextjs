@@ -1,6 +1,15 @@
 import nodemailer from 'nodemailer';
 import { getSettings } from './store';
 
+export function escapeHtml(input: string): string {
+  return input
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 export function wrapExpertLabEmailHtml(heading: string, bodyHtml: string, ctaLabel = '', ctaUrl = ''): string {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://expertlab.shop';
   const ctaBlock = ctaLabel && ctaUrl
@@ -22,14 +31,14 @@ export function wrapExpertLabEmailHtml(heading: string, bodyHtml: string, ctaLab
       <a href="${siteUrl}" style="color:#067a02;text-decoration:none;font-weight:600;">Catalog</a> &middot;
       <a href="${siteUrl}/my-account" style="color:#067a02;text-decoration:none;font-weight:600;">My Account</a> &middot;
       <a href="${siteUrl}/terms" style="color:#067a02;text-decoration:none;font-weight:600;">Terms</a> &middot;
-      Support: <a href="mailto:support@expertlab.in" style="color:#067a02;text-decoration:none;font-weight:600;">support@expertlab.in</a>
+      Support: <a href="mailto:dev.smartcare@gmail.com" style="color:#114b26;text-decoration:none;font-weight:600;">dev.smartcare@gmail.com</a>
     </td></tr>
   </table>
   </td></tr></table></body></html>`;
 }
 
 export async function sendBrandedEmail(to: string, subject: string, heading: string, bodyHtml: string, ctaLabel = '', ctaUrl = ''): Promise<boolean> {
-  const settings = getSettings();
+  const settings = await getSettings();
   if (!settings.smtpHost || !settings.smtpUser || !settings.smtpPass) {
     return false;
   }

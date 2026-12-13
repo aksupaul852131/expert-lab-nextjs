@@ -15,6 +15,8 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
   const pathname = usePathname();
   const { cart, openCart } = useCart();
 
+  const isStandaloneAuth = pathname.startsWith('/admin') || (pathname === '/my-account' && !userName);
+
   const [couponText, setCouponText] = useState('10LAB');
   const [headerQuery, setHeaderQuery] = useState('');
   const [overlayQuery, setOverlayQuery] = useState('');
@@ -40,6 +42,10 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
     setHeaderQuery('');
     setOverlayQuery('');
   }, [pathname]);
+
+  if (isStandaloneAuth) {
+    return null;
+  }
 
   const copyCoupon = () => {
     if (navigator.clipboard?.writeText) {
@@ -151,13 +157,11 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
                     <>
                       <div className="el-user-dropdown-head">{userName}</div>
                       <Link href="/my-account" className="el-user-dropdown-item" role="menuitem">My Account</Link>
-                      <Link href="/admin" className="el-user-dropdown-item" role="menuitem">Admin Panel</Link>
                     </>
                   ) : (
                     <>
                       <Link href="/my-account" className="el-user-dropdown-item" role="menuitem">Login</Link>
                       <Link href="/my-account?mode=register" className="el-user-dropdown-item" role="menuitem">Create Account</Link>
-                      <Link href="/admin" className="el-user-dropdown-item" role="menuitem">Admin Panel</Link>
                     </>
                   )}
                 </div>
@@ -251,7 +255,6 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
           <Link href="/software" className={`el-mobile-nav-link ${pathname === '/software' ? 'active' : ''}`}>Software</Link>
           <Link href="/upload" className={`el-mobile-nav-link ${pathname === '/upload' ? 'active' : ''}`}>Upload</Link>
           <Link href="/how-it-works" className={`el-mobile-nav-link ${pathname === '/how-it-works' ? 'active' : ''}`}>How It Works</Link>
-          <Link href="/admin" className={`el-mobile-nav-link ${pathname === '/admin' ? 'active' : ''}`}>Admin Panel</Link>
         </nav>
         <div className="el-mobile-nav-footer">
           <Link href="/my-account" className="el-btn el-btn-primary" style={{ width: '100%' }}>

@@ -16,7 +16,7 @@ export async function POST(req: Request) {
     if (!cleanEmail || password.length < 6) {
       return NextResponse.json({ message: 'Valid email and password (min 6 chars) required.' }, { status: 400 });
     }
-    if (findUserByEmail(cleanEmail)) {
+    if (await findUserByEmail(cleanEmail)) {
       return NextResponse.json({ message: 'An account with this email already exists.' }, { status: 409 });
     }
     const user = {
@@ -26,7 +26,7 @@ export async function POST(req: Request) {
       passwordHash: hashPassword(password),
       createdAt: Math.floor(Date.now() / 1000),
     };
-    addUser(user);
+    await addUser(user);
 
     const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://expertlab.shop';
     await sendBrandedEmail(

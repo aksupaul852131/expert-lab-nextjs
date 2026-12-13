@@ -123,14 +123,24 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
           {cart.length === 0 ? (
             <div className="el-cart-empty">
               <div className="el-cart-empty-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
                   <circle cx="9" cy="21" r="1" />
                   <circle cx="20" cy="21" r="1" />
                   <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
                 </svg>
               </div>
               <h4>Your cart is empty</h4>
-              <p>Add EEPROM dumps or MCU packages from the catalog to get started.</p>
+              <p>Add verified EEPROM dumps or MCU packages from the catalog to get started.</p>
+              <button
+                type="button"
+                className="el-btn el-btn-primary el-btn-sm"
+                onClick={() => {
+                  setIsCartOpen(false);
+                  router.push('/');
+                }}
+              >
+                Browse Catalog
+              </button>
             </div>
           ) : (
             cart.map((item) => (
@@ -145,12 +155,17 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
                 </Link>
                 <div className="el-cart-item-info">
                   <div className="el-cart-item-meta">
-                    {item.brand} · {item.mcu}
+                    <span className="el-cart-item-brand">{item.brand}</span>
+                    <span>&middot;</span>
+                    <span>{item.mcu}</span>
                   </div>
                   <Link href={item.url} className="el-cart-item-title" onClick={() => setIsCartOpen(false)}>
                     {item.title}
                   </Link>
-                  <div className="el-cart-item-price">₹{item.priceInr}</div>
+                  <div className="el-cart-item-bottom">
+                    <span className="el-cart-item-price">₹{item.priceInr}</span>
+                    <span className="el-cart-item-tag">Instant ZIP</span>
+                  </div>
                 </div>
                 <button
                   type="button"
@@ -159,7 +174,9 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
                   aria-label="Remove item"
                   title="Remove item"
                 >
-                  &times;
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
+                    <path d="M18 6L6 18M6 6l12 12" />
+                  </svg>
                 </button>
               </div>
             ))
@@ -168,9 +185,12 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
         {cart.length > 0 && (
           <div className="el-drawer-footer">
+            <div className="el-cart-promo-hint">
+              <span>Have a coupon? Use <strong>10LAB</strong> at checkout for 10% off.</span>
+            </div>
             <div className="el-cart-summary-row">
               <span>Digital Delivery</span>
-              <strong style={{ color: 'var(--el-accent)' }}>Instant</strong>
+              <strong style={{ color: 'var(--el-accent)' }}>Instant Download</strong>
             </div>
             <div className="el-cart-summary-total">
               <span>Total Payable</span>
@@ -179,7 +199,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
             <button
               type="button"
               className="el-btn el-btn-primary"
-              style={{ width: '100%' }}
+              style={{ width: '100%', minHeight: 46 }}
               onClick={() => {
                 setIsCartOpen(false);
                 router.push('/checkout');

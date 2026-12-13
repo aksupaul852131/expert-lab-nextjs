@@ -1,5 +1,13 @@
+import crypto from 'crypto';
 import { NextResponse } from 'next/server';
 import { ADMIN_COOKIE, signToken } from '@/lib/auth';
+
+function safeEquals(a: string, b: string): boolean {
+  const bufA = Buffer.from(a);
+  const bufB = Buffer.from(b);
+  if (bufA.length !== bufB.length) return false;
+  return crypto.timingSafeEqual(bufA, bufB);
+}
 
 export async function POST(req: Request) {
   try {
@@ -7,7 +15,7 @@ export async function POST(req: Request) {
     const expectedEmail = (process.env.ADMIN_EMAIL || 'admin@expertlab.shop').trim().toLowerCase();
     const expectedPass = process.env.ADMIN_PASSWORD || '';
 
-    if (!expectedPass || email.trim().toLowerCase() !== expectedEmail || password !== expectedPass) {
+    if (!expectedPass || email.trim().toLowerCase() !== expectedEmail || !safeEquals(password, expectedPass)) {
       return NextResponse.json({ message: 'Invalid admin credentials.' }, { status: 401 });
     }
 

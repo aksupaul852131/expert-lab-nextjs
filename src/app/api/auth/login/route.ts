@@ -5,7 +5,7 @@ import { findUserByEmail } from '@/lib/store';
 export async function POST(req: Request) {
   try {
     const { email = '', password = '' } = (await req.json()) as { email?: string; password?: string };
-    const user = findUserByEmail(email);
+    const user = await findUserByEmail(email);
     if (!user || !verifyPassword(password, user.passwordHash)) {
       return NextResponse.json({ message: 'Invalid email or password.' }, { status: 401 });
     }

@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getCatalogItems, getFirmwareByKey, getRelatedFirmware } from '@/lib/catalog';
+import { getFirmwareByKeyAsync, getPublicCatalogItemsAsync, getRelatedFirmware, stripPrivateFileUrls } from '@/lib/catalog';
 import McuChipSvg from '@/components/McuChipSvg';
 import FirmwareDetailActions from '@/components/FirmwareDetailActions';
 import RelatedCardFooter from '@/components/RelatedCardFooter';
@@ -11,7 +11,7 @@ export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }: { params: Promise<{ brand: string; slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const item = getFirmwareByKey(slug);
+  const item = await getFirmwareByKeyAsync(slug);
   if (!item) return { title: 'Firmware Not Found — Expert Lab' };
   return {
     title: `${item.brand} ${item.title} (${item.mcu}) — Expert Lab`,
@@ -21,10 +21,11 @@ export async function generateMetadata({ params }: { params: Promise<{ brand: st
 
 export default async function FirmwareDetailPage({ params }: { params: Promise<{ brand: string; slug: string }> }) {
   const { slug } = await params;
-  const item = getFirmwareByKey(slug);
-  if (!item) notFound();
+  const rawItem = await getFirmwareByKeyAsync(slug);
+  if (!rawItem) notFound();
+  const item = stripPrivateFileUrls([rawItem])[0];
 
-  const allItems = getCatalogItems();
+  const allItems = await getPublicCatalogItemsAsync();
   const mcuCount = allItems.filter((x) => x.catSlug === 'mcu-data').length;
   const eepromCount = allItems.filter((x) => x.catSlug === 'eeprom-data').length;
   const related = getRelatedFirmware(item, 4);

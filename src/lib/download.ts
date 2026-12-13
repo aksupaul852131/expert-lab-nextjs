@@ -49,7 +49,9 @@ export function resolveLocalFirmwareFile(firmwareId: string, fileIndex: number):
     const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf-8')) as Record<string, string>;
     const rel = manifest[`${firmwareId}|${fileIndex}`];
     if (!rel) return null;
-    const full = path.join(base, rel);
+    const baseResolved = path.resolve(base);
+    const full = path.resolve(baseResolved, rel);
+    if (!full.startsWith(baseResolved + path.sep)) return null;
     return fs.existsSync(full) ? full : null;
   } catch {
     return null;

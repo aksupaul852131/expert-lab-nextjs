@@ -75,6 +75,8 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
 
           <nav className="el-nav" aria-label="Primary navigation">
             <Link href="/" className={`el-nav-link ${pathname === '/' ? 'active' : ''}`}>Catalog</Link>
+            <Link href="/tools" className={`el-nav-link ${pathname === '/tools' ? 'active' : ''}`}>Tools</Link>
+            <Link href="/sensors" className={`el-nav-link ${pathname === '/sensors' ? 'active' : ''}`}>Sensors</Link>
             <Link href="/software" className={`el-nav-link ${pathname === '/software' ? 'active' : ''}`}>Software</Link>
             <Link href="/upload" className={`el-nav-link ${pathname === '/upload' ? 'active' : ''}`}>Upload</Link>
             <Link href="/how-it-works" className={`el-nav-link ${pathname === '/how-it-works' ? 'active' : ''}`}>How It Works</Link>
@@ -252,6 +254,8 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
         </div>
         <nav className="el-mobile-nav-list" aria-label="Mobile menu">
           <Link href="/" className={`el-mobile-nav-link ${pathname === '/' ? 'active' : ''}`}>Catalog</Link>
+          <Link href="/tools" className={`el-mobile-nav-link ${pathname === '/tools' ? 'active' : ''}`}>PCB Tools</Link>
+          <Link href="/sensors" className={`el-mobile-nav-link ${pathname === '/sensors' ? 'active' : ''}`}>Sensor Values</Link>
           <Link href="/software" className={`el-mobile-nav-link ${pathname === '/software' ? 'active' : ''}`}>Software</Link>
           <Link href="/upload" className={`el-mobile-nav-link ${pathname === '/upload' ? 'active' : ''}`}>Upload</Link>
           <Link href="/how-it-works" className={`el-mobile-nav-link ${pathname === '/how-it-works' ? 'active' : ''}`}>How It Works</Link>

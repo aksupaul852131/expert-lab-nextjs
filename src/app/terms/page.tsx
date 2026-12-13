@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import PageSidebar from '@/components/PageSidebar';
 
 export const metadata: Metadata = { title: 'Terms of Service — Expert Lab' };
 
@@ -11,7 +12,9 @@ export default function TermsPage() {
         <nav className="el-breadcrumb" aria-label="Breadcrumb" style={{ paddingTop: 28 }}>
           <Link href="/">Catalog</Link><span>/</span><span className="el-breadcrumb-current">Terms of Service</span>
         </nav>
-        <article className="el-legal-card">
+        <div className="el-page-split">
+          <div className="el-page-main-col">
+            <article className="el-legal-card">
           <h1>Terms of Service</h1>
           <p className="el-legal-updated">Expert Lab &middot; Independent PCB Repair Archive</p>
           <p>By accessing or using Expert Lab, you agree to the following terms governing our independent PCB repair, diagnostic reference, and technical archive platform.</p>
@@ -26,7 +29,10 @@ export default function TermsPage() {
           </ul>
           <h2>4. Intellectual Property &amp; Takedown</h2>
           <p>Please see our <Link href="/dmca" style={{ color: 'var(--el-accent)', fontWeight: 700 }}>DMCA &amp; Takedown Policy</Link> or contact <strong>dev.smartcare@gmail.com</strong>.</p>
-        </article>
+            </article>
+          </div>
+          <PageSidebar />
+        </div>
       </div>
     </main>
   );

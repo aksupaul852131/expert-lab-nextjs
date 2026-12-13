@@ -47,6 +47,8 @@ export default function SiteFooter({ userName }: { userName?: string | null }) {
             <div className="el-footer-col">
               <h4>Platform</h4>
               <Link href="/">Firmware Catalog</Link>
+              <Link href="/tools">PCB Technician Tools</Link>
+              <Link href="/sensors">AC Sensor Values</Link>
               <Link href="/software">Flashing Software</Link>
               <Link href="/upload">Upload Firmware</Link>
               <Link href="/how-it-works">How It Works</Link>

@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import PageSidebar from '@/components/PageSidebar';
 
 export const metadata: Metadata = {
   title: 'Flashing Software & Tools — Expert Lab',
@@ -33,8 +34,9 @@ export default function SoftwarePage() {
       </div>
 
       <div className="el-container">
-
-        <div className="el-steps-grid" style={{ marginBottom: 40 }}>
+        <div className="el-page-split">
+          <div className="el-page-main-col">
+            <div className="el-steps-grid" style={{ marginBottom: 40 }}>
           <div className="el-step-card">
             <div className="el-sw-step-head">
               <span className="el-step-badge">1</span>
@@ -96,7 +98,10 @@ export default function SoftwarePage() {
               </div>
             ))}
           </div>
-        </section>
+            </section>
+          </div>
+          <PageSidebar />
+        </div>
       </div>
     </main>
   );

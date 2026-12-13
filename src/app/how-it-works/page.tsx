@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import PageSidebar from '@/components/PageSidebar';
 
 export const metadata: Metadata = {
   title: 'How It Works — Expert Lab',
@@ -17,8 +18,9 @@ export default function HowItWorksPage() {
       </div>
 
       <div className="el-container">
-
-        <div className="el-steps-grid" style={{ marginBottom: 40 }}>
+        <div className="el-page-split">
+          <div className="el-page-main-col">
+            <div className="el-steps-grid" style={{ marginBottom: 32 }}>
           <div className="el-step-card">
             <div className="el-step-num">1</div>
             <h3>Find Your PCB / IC</h3>
@@ -36,8 +38,11 @@ export default function HowItWorksPage() {
           </div>
         </div>
 
-        <div style={{ textAlign: 'center', marginBottom: 64 }}>
-          <Link href="/" className="el-btn el-btn-primary">Browse Catalog</Link>
+            <div style={{ marginBottom: 40 }}>
+              <Link href="/" className="el-btn el-btn-primary">Browse Catalog</Link>
+            </div>
+          </div>
+          <PageSidebar />
         </div>
       </div>
     </main>

@@ -5,8 +5,8 @@ import type { Metadata } from 'next';
 import SensorCatalogClient, { type SensorModelRecord } from '@/components/SensorCatalogClient';
 
 export const metadata: Metadata = {
-  title: 'Inverter AC Sensor Values (Model-Wise NTC Reference) — Expert Lab',
-  description: 'Model-wise Inverter AC PCB NTC sensor resistance values at 15°C and 25°C, connector wire colors, and pull-up/pull-down biasing resistor values.',
+  title: 'Inverter AC Sensor Values (Brand-Wise @25°C NTC Reference) — Expert Lab',
+  description: 'Brand-wise Inverter AC PCB NTC sensor resistance values at 25°C and connector wire color codes.',
 };
 
 function loadSensors(): SensorModelRecord[] {
@@ -23,7 +23,7 @@ export default function SensorsPage() {
       <div className="el-page-header">
         <div className="el-container">
           <h1>Inverter AC <span className="el-hero-accent">Sensor Values</span></h1>
-          <p>Model-wise NTC resistance (@15°C &amp; @25°C), wire color codes, and PCB pull-up/pull-down biasing resistors.</p>
+          <p>Select an AC brand to view its available sensor types, wire colors, and verified @25°C resistance values.</p>
         </div>
       </div>
 

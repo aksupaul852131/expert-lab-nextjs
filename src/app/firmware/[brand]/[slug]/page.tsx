@@ -13,9 +13,18 @@ export async function generateMetadata({ params }: { params: Promise<{ brand: st
   const { slug } = await params;
   const item = await getFirmwareByKeyAsync(slug);
   if (!item) return { title: 'Firmware Not Found — Expert Lab' };
+  const title = `${item.brand} ${item.title} (${item.mcu}) — Expert Lab`;
+  const description = `${item.brand} ${item.title} (${item.mcu}) — ${item.rawCategory} verified archive files for PCB repair.`;
   return {
-    title: `${item.brand} ${item.title} (${item.mcu}) — Expert Lab`,
-    description: `${item.brand} ${item.title} (${item.mcu}) — ${item.rawCategory} verified archive files.`,
+    title,
+    description,
+    alternates: { canonical: item.url },
+    openGraph: {
+      title,
+      description,
+      url: item.url,
+      type: 'article',
+    },
   };
 }
 

@@ -12,9 +12,41 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-jakarta' });
 const jetbrains = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' });
 
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://expertlab.shop').replace(/\/+$/, '');
+
 export const metadata: Metadata = {
-  title: 'Expert Lab — Verified PCB Firmware, EEPROM & MCU Software',
-  description: 'Independent technical repair & diagnostic file archive for inverter AC PCBs, appliance boards, and embedded controllers.',
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: 'Expert Lab — Verified PCB Firmware, EEPROM & MCU Software',
+    template: '%s',
+  },
+  description:
+    'Independent technical repair & diagnostic file archive for inverter AC PCBs, appliance boards, NTC sensor values, and embedded controllers.',
+  keywords: [
+    'inverter ac pcb firmware',
+    'eeprom dump bin',
+    'mcu hex software',
+    'inverter ac sensor values',
+    'pcb repair tools',
+    'resistor color code calculator',
+    'smd code decoder',
+  ],
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    siteName: 'Expert Lab',
+    title: 'Expert Lab — Verified PCB Firmware, EEPROM & MCU Software',
+    description:
+      'Verified EEPROM dumps, MCU packages, interactive PCB repair tools, and brand-wise inverter AC sensor values.',
+    images: [{ url: '/assets/logo.png', width: 512, height: 512, alt: 'Expert Lab' }],
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Expert Lab — Verified PCB Firmware & Repair Tools',
+    description:
+      'Verified EEPROM dumps, MCU packages, interactive PCB repair tools, and inverter AC sensor values.',
+    images: ['/assets/logo.png'],
+  },
   icons: { icon: '/assets/logo.png' },
 };
 

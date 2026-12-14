@@ -364,6 +364,50 @@ export default function CatalogExplorer({ catalog }: { catalog: FirmwareItem[] }
           <Link href="/upload" className="el-btn el-btn-primary">Upload Firmware</Link>
         </div>
 
+        <section className="el-home-tools-section el-reveal" data-reveal aria-label="Technician Tools and Sensor Values">
+          <div className="el-appliance-head">
+            <h2>Technician Bench Tools &amp; Sensors</h2>
+            <p>Interactive visual calculators and brand-wise @25°C NTC sensor values for PCB repair.</p>
+          </div>
+          <div className="el-home-tools-grid">
+            <Link href="/tools" className="el-home-tool-card">
+              <div className="el-home-tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 120 44" width="96" height="36">
+                  <rect x="4" y="19" width="20" height="6" rx="2" fill="#94a3b8" />
+                  <rect x="96" y="19" width="20" height="6" rx="2" fill="#94a3b8" />
+                  <path d="M22,11 C22,7 26,5 32,5 L88,5 C94,5 98,7 98,11 L98,33 C98,37 94,39 88,39 L32,39 C26,39 22,37 22,33 Z" fill="#ebd2a0" stroke="#b0915a" strokeWidth="1.5" />
+                  <rect x="34" y="6" width="7" height="32" rx="1" fill="#eab308" />
+                  <rect x="48" y="6" width="7" height="32" rx="1" fill="#7c3aed" />
+                  <rect x="62" y="6" width="7" height="32" rx="1" fill="#dc2626" />
+                  <rect x="80" y="6" width="7" height="32" rx="1" fill="#d4af37" />
+                </svg>
+              </div>
+              <div className="el-home-tool-body">
+                <span className="el-adm-brand-tag">4 Visual Tools</span>
+                <h3>PCB Technician Tools</h3>
+                <p>Resistor Color Code, SMD Decoder, Comparator Simulator &amp; Voltage Divider.</p>
+                <span className="el-home-tool-cta">Browse Tools &rarr;</span>
+              </div>
+            </Link>
+
+            <Link href="/sensors" className="el-home-tool-card">
+              <div className="el-home-tool-icon" aria-hidden="true">
+                <svg viewBox="0 0 110 48" width="90" height="40">
+                  <rect x="8" y="6" width="94" height="36" rx="6" fill="#0f3518" stroke="#16a34a" strokeWidth="1.5" />
+                  <circle cx="30" cy="24" r="9" fill="#86efac" opacity="0.9" />
+                  <text x="68" y="28" textAnchor="middle" fill="#ffffff" fontSize="13" fontWeight="800" fontFamily="monospace">@25°C</text>
+                </svg>
+              </div>
+              <div className="el-home-tool-body">
+                <span className="el-adm-brand-tag">Brand-Wise NTC</span>
+                <h3>Inverter AC Sensor Values</h3>
+                <p>Verified @25°C sensor resistance &amp; connector wire colors by AC brand.</p>
+                <span className="el-home-tool-cta">Browse Sensors &rarr;</span>
+              </div>
+            </Link>
+          </div>
+        </section>
+
         <section className="el-appliance-section el-reveal" data-reveal aria-label="Supported Appliances">
           <div className="el-appliance-head">
             <h2>Appliance PCB Coverage</h2>

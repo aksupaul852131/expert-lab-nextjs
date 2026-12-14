@@ -19,6 +19,19 @@ export interface SensorModelRecord {
   sensors: SensorEntry[];
 }
 
+interface SensorVariantGroup {
+  key: string;
+  typeNumber: number;
+  sensors: SensorEntry[];
+  models: string[];
+}
+
+interface BrandGroup {
+  brand: string;
+  variants: SensorVariantGroup[];
+  totalModels: number;
+}
+
 function getWireColorHex(connector: string): string | null {
   const up = connector.toUpperCase();
   if (up.includes('WHITE')) return '#f8fafc';
@@ -32,131 +45,124 @@ function getWireColorHex(connector: string): string | null {
   return null;
 }
 
+const POPULAR_BRANDS = new Set(['DAIKIN', 'LG', 'VOLTAS', 'CARRIER', 'BLUESTAR', 'HAIER']);
+
 export default function SensorCatalogClient({ items }: { items: SensorModelRecord[] }) {
   const [query, setQuery] = useState('');
-  const [brand, setBrand] = useState('ALL');
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [selectedBrand, setSelectedBrand] = useState<string | null>(null);
 
-  const brands = useMemo(() => {
-    const counts = new Map<string, number>();
-    items.forEach((it) => counts.set(it.brand, (counts.get(it.brand) || 0) + 1));
-    return ['ALL', ...Array.from(counts.keys()).sort()];
+  const brandGroups = useMemo<BrandGroup[]>(() => {
+    const map = new Map<string, Map<string, { sensors: SensorEntry[]; models: string[] }>>();
+
+    for (const item of items) {
+      if (!POPULAR_BRANDS.has(item.brand)) continue;
+      if (!map.has(item.brand)) map.set(item.brand, new Map());
+      const variantMap = map.get(item.brand)!;
+      const sig = JSON.stringify(
+        item.sensors.map((s) => [s.name, s.val25C || '', s.connector || ''])
+      );
+      if (!variantMap.has(sig)) {
+        variantMap.set(sig, { sensors: item.sensors, models: [item.model] });
+      } else {
+        variantMap.get(sig)!.models.push(item.model);
+      }
+    }
+
+    return Array.from(map.entries())
+      .map(([brand, variantMap]) => {
+        const variants: SensorVariantGroup[] = Array.from(variantMap.entries()).map(([key, v], idx) => ({
+          key,
+          typeNumber: idx + 1,
+          sensors: v.sensors,
+          models: v.models,
+        }));
+        const totalModels = variants.reduce((sum, v) => sum + v.models.length, 0);
+        return { brand, variants, totalModels };
+      })
+      .sort((a, b) => a.brand.localeCompare(b.brand));
   }, [items]);
 
-  const filtered = useMemo(() => {
+  const filteredBrands = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return items.filter((it) => {
-      if (brand !== 'ALL' && it.brand !== brand) return false;
-      if (!q) return true;
-      const hay = `${it.brand} ${it.model} ${it.biasType}`.toLowerCase();
-      return hay.includes(q);
-    });
-  }, [items, brand, query]);
+    if (!q) return brandGroups;
+    return brandGroups.filter(
+      (g) =>
+        g.brand.toLowerCase().includes(q) ||
+        g.variants.some((v) => v.models.some((m) => m.toLowerCase().includes(q)))
+    );
+  }, [brandGroups, query]);
 
-  const selectedItem = useMemo(
-    () => (selectedId ? items.find((i) => i.id === selectedId) || null : null),
-    [items, selectedId]
+  const activeBrandGroup = useMemo(
+    () => (selectedBrand ? brandGroups.find((g) => g.brand === selectedBrand) || null : null),
+    [brandGroups, selectedBrand]
   );
 
-  const relatedItems = useMemo(() => {
-    if (!selectedItem) return [];
-    const sameBrand = items.filter((i) => i.id !== selectedItem.id && i.brand === selectedItem.brand);
-    const others = items.filter((i) => i.id !== selectedItem.id && i.brand !== selectedItem.brand);
-    return [...sameBrand, ...others].slice(0, 4);
-  }, [items, selectedItem]);
-
-  const openModel = (id: string) => {
-    setSelectedId(id);
+  const openBrand = (brandName: string) => {
+    setSelectedBrand(brandName);
     if (typeof window !== 'undefined') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
 
-  if (selectedItem) {
+  if (activeBrandGroup) {
+    const typeCount = activeBrandGroup.variants.length;
     return (
       <div className="el-sensors-wrap el-adm-tab-stage">
         <div className="el-sensor-article-top">
-          <button type="button" className="el-btn el-btn-outline el-btn-sm" onClick={() => setSelectedId(null)}>
-            &larr; All Sensor Models
+          <button type="button" className="el-btn el-btn-outline el-btn-sm" onClick={() => setSelectedBrand(null)}>
+            &larr; All Brands
           </button>
         </div>
 
-        <article className="el-sensor-article">
-          <div className="el-sensor-article-head">
-            <div className="el-sensor-badges">
-              <span className="el-adm-brand-tag">{selectedItem.brand}</span>
-              <span className="el-sensor-bias-tag">{selectedItem.biasType}</span>
-              <span className="el-sensor-bias-tag">{selectedItem.sensorCount} Sensors</span>
-            </div>
-            <h2>{selectedItem.model}</h2>
-            <p>
-              Verified NTC thermistor resistance values at <strong>15°C</strong> and <strong>25°C</strong>, connector wire colors, and PCB biasing resistor values.
-            </p>
-          </div>
+        <div className="el-sensor-brand-banner">
+          <span className="el-adm-brand-tag">{activeBrandGroup.brand}</span>
+          <h2>
+            {activeBrandGroup.brand} uses {typeCount} type{typeCount === 1 ? '' : 's'} of sensor{typeCount === 1 ? '' : 's'}
+          </h2>
+          <p>Showing verified @25°C NTC resistance values and wire/connector color codes.</p>
+        </div>
 
-          <div className="el-sensor-rows">
-            {selectedItem.sensors.map((s, idx) => {
-              const dotHex = getWireColorHex(s.connector);
-              return (
-                <div key={`${selectedItem.id}-${idx}`} className="el-sensor-row">
-                  <div className="el-sensor-name-col">
-                    <div className="el-sensor-name">{s.name}</div>
-                    {s.connector && (
-                      <div className="el-sensor-wire">
-                        {dotHex && <span className="el-sensor-wire-dot" style={{ background: dotHex }} />}
-                        <span>{s.connector}</span>
-                      </div>
-                    )}
-                  </div>
+        <div className="el-sensor-variants-list">
+          {activeBrandGroup.variants.map((variant) => (
+            <article key={variant.key} className="el-sensor-card">
+              <div className="el-sensor-card-head">
+                <div className="el-sensor-badges">
+                  <span className="el-sensor-type-pill">Type {variant.typeNumber}</span>
+                  <span className="el-sensor-bias-tag">{variant.sensors.length} Sensors</span>
+                </div>
+                <div className="el-sensor-models-line">
+                  Boards: {variant.models.join(' · ')}
+                </div>
+              </div>
 
-                  <div className="el-sensor-vals">
-                    {s.val15C && (
-                      <div className="el-sensor-metric">
-                        <small>@15°C</small>
-                        <strong>{s.val15C}</strong>
+              <div className="el-sensor-rows">
+                {variant.sensors.map((s, idx) => {
+                  const dotHex = getWireColorHex(s.connector);
+                  return (
+                    <div key={`${variant.typeNumber}-${idx}`} className="el-sensor-row">
+                      <div className="el-sensor-name-col">
+                        <div className="el-sensor-name">{s.name}</div>
+                        {s.connector && (
+                          <div className="el-sensor-wire">
+                            {dotHex && <span className="el-sensor-wire-dot" style={{ background: dotHex }} />}
+                            <span>{s.connector}</span>
+                          </div>
+                        )}
                       </div>
-                    )}
-                    {s.val25C && (
-                      <div className="el-sensor-metric is-main">
-                        <small>@25°C</small>
-                        <strong>{s.val25C}</strong>
-                      </div>
-                    )}
-                    {s.biasResistor && (
-                      <div className="el-sensor-metric">
-                        <small>Bias R</small>
-                        <strong>{s.biasResistor}</strong>
-                      </div>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </article>
 
-        <section className="el-sensor-related">
-          <h3>Related PCB Sensor Models</h3>
-          <div className="el-sensor-post-list">
-            {relatedItems.map((rel) => (
-              <button
-                key={rel.id}
-                type="button"
-                className="el-sensor-post-row"
-                onClick={() => openModel(rel.id)}
-              >
-                <div className="el-sensor-post-left">
-                  <span className="el-adm-brand-tag">{rel.brand}</span>
-                  <strong>{rel.model}</strong>
-                </div>
-                <div className="el-sensor-post-right">
-                  <span className="el-sensor-bias-tag">{rel.sensorCount} Sensors</span>
-                  <span className="el-sensor-post-cta">Read Values &rarr;</span>
-                </div>
-              </button>
-            ))}
-          </div>
-        </section>
+                      <div className="el-sensor-vals">
+                        <div className="el-sensor-metric is-main">
+                          <small>@25°C</small>
+                          <strong>{s.val25C || '—'}</strong>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
     );
   }
@@ -171,48 +177,35 @@ export default function SensorCatalogClient({ items }: { items: SensorModelRecor
           </svg>
           <input
             type="search"
-            placeholder="Search PCB model (e.g. MITE35DG, MCC-5009, EAX66205202, KFR-35W)..."
+            placeholder="Search brand or board (e.g. DAIKIN, LG, CARRIER, MITE35DG)..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
           />
         </div>
-
-        <div className="el-sensors-brands" role="tablist" aria-label="Filter by brand">
-          {brands.map((b) => (
-            <button
-              key={b}
-              type="button"
-              className={`el-adm-pill-btn ${brand === b ? 'active' : ''}`}
-              onClick={() => setBrand(b)}
-            >
-              {b === 'ALL' ? `All (${items.length})` : b}
-            </button>
-          ))}
-        </div>
       </div>
 
-      {filtered.length === 0 ? (
+      {filteredBrands.length === 0 ? (
         <div className="el-empty-state">
-          <h3>No matching PCB sensor models</h3>
-          <p style={{ color: 'var(--el-muted)', marginTop: 6 }}>Try searching another board revision or brand.</p>
+          <h3>No matching brands found</h3>
+          <p style={{ color: 'var(--el-muted)', marginTop: 6 }}>Try searching another AC brand or PCB model.</p>
         </div>
       ) : (
-        <div className="el-sensor-post-list">
-          {filtered.map((item) => (
+        <div className="el-sensor-brand-grid">
+          {filteredBrands.map((group) => (
             <button
-              key={item.id}
+              key={group.brand}
               type="button"
-              className="el-sensor-post-row"
-              onClick={() => openModel(item.id)}
+              className="el-sensor-brand-card"
+              onClick={() => openBrand(group.brand)}
             >
-              <div className="el-sensor-post-left">
-                <span className="el-adm-brand-tag">{item.brand}</span>
-                <strong>{item.model}</strong>
+              <div className="el-sensor-brand-top">
+                <span className="el-adm-brand-tag">
+                  {group.variants.length} Type{group.variants.length === 1 ? '' : 's'}
+                </span>
+                <span className="el-sensor-brand-arrow">&rarr;</span>
               </div>
-              <div className="el-sensor-post-right">
-                <span className="el-sensor-bias-tag">{item.sensorCount} Sensors</span>
-                <span className="el-sensor-post-cta">View Values &rarr;</span>
-              </div>
+              <h3>{group.brand}</h3>
+              <p>{group.totalModels} PCB board{group.totalModels === 1 ? '' : 's'} &middot; @25°C values</p>
             </button>
           ))}
         </div>

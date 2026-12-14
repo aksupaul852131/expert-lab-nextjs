@@ -2,7 +2,7 @@
   {
     "id": "mite35dg-ab-rev1-4",
     "model": "MITE35DG-AB REV1.4",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -33,7 +33,7 @@
   {
     "id": "kfr-51w-bp2",
     "model": "KFR-51W/BP2",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -64,7 +64,7 @@
   {
     "id": "pcbf1-rev1-6",
     "model": "PCBF1 REV1.6",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -93,9 +93,9 @@
     "rawNotes": ""
   },
   {
-    "id": "sx-w-n64sl2pa",
+    "id": "sx-w-n64sl2pa-gree",
     "model": "SX-W-N64SL2PA",
-    "brand": "GREE / BLUESTAR",
+    "brand": "GREE",
     "biasType": "Pull-Up / Divider",
     "sensorCount": 3,
     "sensors": [
@@ -124,9 +124,40 @@
     "rawNotes": ""
   },
   {
-    "id": "wp-030-04",
+    "id": "sx-w-n64sl2pa-bluestar",
+    "model": "SX-W-N64SL2PA",
+    "brand": "BLUESTAR",
+    "biasType": "Pull-Up / Divider",
+    "sensorCount": 3,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "BLACK (CN7)",
+        "val15C": "79 k\u03a9",
+        "val25C": "51 k\u03a9",
+        "biasResistor": ""
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "GREEN(CN8)",
+        "val15C": "30 k\u03a9",
+        "val25C": "20 k\u03a9",
+        "biasResistor": ""
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "BLUE(CN9)",
+        "val15C": "21 k\u03a9",
+        "val25C": "15 k\u03a9",
+        "biasResistor": ""
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "wp-030-04-toshiba",
     "model": "WP-030-04",
-    "brand": "TOSHIBA / CARRIER",
+    "brand": "TOSHIBA",
     "biasType": "Pull-Up",
     "sensorCount": 4,
     "sensors": [
@@ -162,9 +193,85 @@
     "rawNotes": ""
   },
   {
-    "id": "wgpod18004-v1-3",
+    "id": "wp-030-04-carrier",
+    "model": "WP-030-04",
+    "brand": "CARRIER",
+    "biasType": "Pull-Up",
+    "sensorCount": 4,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "(TD)",
+        "val15C": "81 k\u03a9",
+        "val25C": "50 k\u03a9",
+        "biasResistor": "6.34 k\u03a9"
+      },
+      {
+        "name": "Suction Temp Sensor",
+        "connector": "(TS)",
+        "val15C": "16 k\u03a9",
+        "val25C": "10 k\u03a9",
+        "biasResistor": ""
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "(TO)",
+        "val15C": "16 k\u03a9",
+        "val25C": "10 k\u03a9",
+        "biasResistor": "30.9 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "",
+        "val15C": "",
+        "val25C": "",
+        "biasResistor": "30.9 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "wgpod18004-v1-3-toshiba",
     "model": "WGPOD18004 V1.3",
-    "brand": "TOSHIBA / CARRIER",
+    "brand": "TOSHIBA",
+    "biasType": "Pull-Down",
+    "sensorCount": 4,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "",
+        "val15C": "80 k\u03a9",
+        "val25C": "50 k\u03a9",
+        "biasResistor": "10 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "",
+        "val15C": "15.9 k\u03a9",
+        "val25C": "10 k\u03a9",
+        "biasResistor": ""
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "",
+        "val15C": "15.9 k\u03a9",
+        "val25C": "10 k\u03a9",
+        "biasResistor": "10 k\u03a9"
+      },
+      {
+        "name": "Condensor",
+        "connector": "",
+        "val15C": "",
+        "val25C": "",
+        "biasResistor": "10 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "wgpod18004-v1-3-carrier",
+    "model": "WGPOD18004 V1.3",
+    "brand": "CARRIER",
     "biasType": "Pull-Down",
     "sensorCount": 4,
     "sensors": [
@@ -274,7 +381,7 @@
   {
     "id": "sx-w-nec52-slac-v1",
     "model": "SX-W-NEC52-SLAC-V1",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -303,9 +410,40 @@
     "rawNotes": ""
   },
   {
-    "id": "sx-w-nec1d",
+    "id": "sx-w-nec1d-gree",
     "model": "SX-W-NEC1D",
-    "brand": "GREE / BLUESTAR",
+    "brand": "GREE",
+    "biasType": "Pull-Down",
+    "sensorCount": 3,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "BLACK",
+        "val15C": "77 k\u03a9",
+        "val25C": "50 k\u03a9",
+        "biasResistor": "5.1 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "GREEN",
+        "val15C": "31 k\u03a9",
+        "val25C": "20 k\u03a9",
+        "biasResistor": "10 k\u03a9"
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "VOILET",
+        "val15C": "21 k\u03a9",
+        "val25C": "15 k\u03a9",
+        "biasResistor": "10 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "sx-w-nec1d-bluestar",
+    "model": "SX-W-NEC1D",
+    "brand": "BLUESTAR",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -367,7 +505,7 @@
   {
     "id": "pcbf1-rev1-7",
     "model": "PCBF1 REV1.7",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -458,9 +596,40 @@
     "rawNotes": ""
   },
   {
-    "id": "pcb05-457-v02",
+    "id": "pcb05-457-v02-whirlpool",
     "model": "PCB05-457-V02",
-    "brand": "WHIRLPOOL / VOLTAS",
+    "brand": "WHIRLPOOL",
+    "biasType": "Pull-Down",
+    "sensorCount": 3,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "WHITE",
+        "val15C": "89 k\u03a9",
+        "val25C": "58 k\u03a9",
+        "biasResistor": "6.8 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "BLACK",
+        "val15C": "8 k\u03a9",
+        "val25C": "5.5 k\u03a9",
+        "biasResistor": "5.1 k\u03a9"
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "YELLOW",
+        "val15C": "7.2 k\u03a9",
+        "val25C": "5.5 k\u03a9",
+        "biasResistor": "5.1 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "pcb05-457-v02-voltas",
+    "model": "PCB05-457-V02",
+    "brand": "VOLTAS",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -491,7 +660,7 @@
   {
     "id": "mite50ch",
     "model": "MITE50CH",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Up / Divider",
     "sensorCount": 3,
     "sensors": [
@@ -520,9 +689,9 @@
     "rawNotes": ""
   },
   {
-    "id": "mcc-5009-03-toshiba-carrier-4s",
+    "id": "mcc-5009-03-toshiba-carrier-4s-toshiba",
     "model": "MCC-5009-03 TOSHIBA-CARRIER (4-Sensor)",
-    "brand": "TOSHIBA / CARRIER",
+    "brand": "TOSHIBA",
     "biasType": "Pull-Up",
     "sensorCount": 4,
     "sensors": [
@@ -558,9 +727,92 @@
     "rawNotes": ""
   },
   {
-    "id": "mcc-5009-03-toshiba-carrier-5s-2",
+    "id": "mcc-5009-03-toshiba-carrier-4s-carrier",
+    "model": "MCC-5009-03 TOSHIBA-CARRIER (4-Sensor)",
+    "brand": "CARRIER",
+    "biasType": "Pull-Up",
+    "sensorCount": 4,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "(TD)",
+        "val15C": "81 k\u03a9",
+        "val25C": "50 k\u03a9",
+        "biasResistor": "6.34 k\u03a9"
+      },
+      {
+        "name": "Suction Temp Sensor",
+        "connector": "(TS)",
+        "val15C": "16 k\u03a9",
+        "val25C": "10 k\u03a9",
+        "biasResistor": ""
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "(TO)",
+        "val15C": "16 k\u03a9",
+        "val25C": "10 k\u03a9",
+        "biasResistor": "8.06 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "",
+        "val15C": "",
+        "val25C": "",
+        "biasResistor": "30.9 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "mcc-5009-03-toshiba-carrier-5s-2-toshiba",
     "model": "MCC-5009-03 TOSHIBA-CARRIER (5-Sensor)",
-    "brand": "TOSHIBA / CARRIER",
+    "brand": "TOSHIBA",
+    "biasType": "Pull-Up",
+    "sensorCount": 5,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "",
+        "val15C": "81 k\u03a9",
+        "val25C": "50 k\u03a9",
+        "biasResistor": "6.34 k\u03a9"
+      },
+      {
+        "name": "Suction Temp Sensor",
+        "connector": "",
+        "val15C": "16 k\u03a9",
+        "val25C": "10 k\u03a9",
+        "biasResistor": ""
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "",
+        "val15C": "16 k\u03a9",
+        "val25C": "10 k\u03a9",
+        "biasResistor": "8.06 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "",
+        "val15C": "",
+        "val25C": "",
+        "biasResistor": "30.9 k\u03a9"
+      },
+      {
+        "name": "Heat Exchanger",
+        "connector": "",
+        "val15C": "",
+        "val25C": "",
+        "biasResistor": "30.9 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "mcc-5009-03-toshiba-carrier-5s-2-carrier",
+    "model": "MCC-5009-03 TOSHIBA-CARRIER (5-Sensor)",
+    "brand": "CARRIER",
     "biasType": "Pull-Up",
     "sensorCount": 5,
     "sensors": [
@@ -667,7 +919,7 @@
   {
     "id": "kfr-35w-bp3n1",
     "model": "KFR-35W/BP3N1",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -696,9 +948,9 @@
     "rawNotes": ""
   },
   {
-    "id": "grjw872-a3-v1-gree-bs",
+    "id": "grjw872-a3-v1-gree-bs-gree",
     "model": "GRJW872-A3 V1 GREE-BS",
-    "brand": "GREE / BLUESTAR",
+    "brand": "GREE",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -727,9 +979,40 @@
     "rawNotes": ""
   },
   {
-    "id": "grjw872-a1-v1-gree-bs",
+    "id": "grjw872-a3-v1-gree-bs-bluestar",
+    "model": "GRJW872-A3 V1 GREE-BS",
+    "brand": "BLUESTAR",
+    "biasType": "Pull-Down",
+    "sensorCount": 3,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "WHITE",
+        "val15C": "80 k\u03a9",
+        "val25C": "50 k\u03a9",
+        "biasResistor": "15 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "BLACK",
+        "val15C": "32 k\u03a9",
+        "val25C": "20 k\u03a9",
+        "biasResistor": "20 k\u03a9"
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "YELLOW",
+        "val15C": "26 k\u03a9",
+        "val25C": "15 k\u03a9",
+        "biasResistor": "15 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "grjw872-a1-v1-gree-bs-gree",
     "model": "GRJW872-A1 V1 GREE-BS",
-    "brand": "GREE / BLUESTAR",
+    "brand": "GREE",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -758,9 +1041,71 @@
     "rawNotes": ""
   },
   {
-    "id": "grjw843-a5-v1-voltas-godrej",
+    "id": "grjw872-a1-v1-gree-bs-bluestar",
+    "model": "GRJW872-A1 V1 GREE-BS",
+    "brand": "BLUESTAR",
+    "biasType": "Pull-Down",
+    "sensorCount": 3,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "WHITE",
+        "val15C": "80 k\u03a9",
+        "val25C": "50 k\u03a9",
+        "biasResistor": "15 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "BLACK",
+        "val15C": "32 k\u03a9",
+        "val25C": "20 k\u03a9",
+        "biasResistor": "20 k\u03a9"
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "YELLOW",
+        "val15C": "26 k\u03a9",
+        "val25C": "15 k\u03a9",
+        "biasResistor": "15 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "grjw843-a5-v1-voltas-godrej-voltas",
     "model": "GRJW843-A5 V1 VOLTAS-GODREJ",
-    "brand": "VOLTAS / GODREJ",
+    "brand": "VOLTAS",
+    "biasType": "Pull-Down",
+    "sensorCount": 3,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "WHITE",
+        "val15C": "80 k\u03a9",
+        "val25C": "50 k\u03a9",
+        "biasResistor": "15 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "BLACK",
+        "val15C": "32 k\u03a9",
+        "val25C": "20 k\u03a9",
+        "biasResistor": "20 k\u03a9"
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "YELLOW",
+        "val15C": "26 k\u03a9",
+        "val25C": "15 k\u03a9",
+        "biasResistor": "15 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "grjw843-a5-v1-voltas-godrej-godrej",
+    "model": "GRJW843-A5 V1 VOLTAS-GODREJ",
+    "brand": "GODREJ",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -1013,9 +1358,9 @@
     "rawNotes": ""
   },
   {
-    "id": "ac02in5-rwpe-170109-ifb-tcl",
+    "id": "ac02in5-rwpe-170109-ifb-tcl-ifb",
     "model": "AC02IN5.RWPE.170109 IFB-TCL",
-    "brand": "IFB / TCL",
+    "brand": "IFB",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -1044,9 +1389,40 @@
     "rawNotes": ""
   },
   {
-    "id": "ac02ig4-rwp-141113-ifb-tcl",
+    "id": "ac02in5-rwpe-170109-ifb-tcl-tcl",
+    "model": "AC02IN5.RWPE.170109 IFB-TCL",
+    "brand": "TCL",
+    "biasType": "Pull-Down",
+    "sensorCount": 3,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "OHT",
+        "val15C": "31.5 k\u03a9",
+        "val25C": "20 k\u03a9",
+        "biasResistor": "2 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "OPT",
+        "val15C": "7.5 k\u03a9",
+        "val25C": "5 k\u03a9",
+        "biasResistor": "5.1 k\u03a9"
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "OAT",
+        "val15C": "7.5 k\u03a9",
+        "val25C": "5 k\u03a9",
+        "biasResistor": "5.1 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "ac02ig4-rwp-141113-ifb-tcl-ifb",
     "model": "AC02IG4.RWP.141113 IFB-TCL",
-    "brand": "IFB / TCL",
+    "brand": "IFB",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -1075,9 +1451,71 @@
     "rawNotes": ""
   },
   {
-    "id": "a010311-v1-0-godrej",
+    "id": "ac02ig4-rwp-141113-ifb-tcl-tcl",
+    "model": "AC02IG4.RWP.141113 IFB-TCL",
+    "brand": "TCL",
+    "biasType": "Pull-Down",
+    "sensorCount": 3,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "OHT",
+        "val15C": "31.5 k\u03a9",
+        "val25C": "20 k\u03a9",
+        "biasResistor": "2 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "OPT",
+        "val15C": "7.5 k\u03a9",
+        "val25C": "5 k\u03a9",
+        "biasResistor": "5.1 k\u03a9"
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "OAT",
+        "val15C": "7.5 k\u03a9",
+        "val25C": "5 k\u03a9",
+        "biasResistor": "5.1 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "a010311-v1-0-godrej-voltas",
     "model": "A010311 V1.0 GODREJ",
-    "brand": "VOLTAS / GODREJ",
+    "brand": "VOLTAS",
+    "biasType": "Pull-Down",
+    "sensorCount": 3,
+    "sensors": [
+      {
+        "name": "Discharge Sensor",
+        "connector": "BLACK",
+        "val15C": "31.5 K",
+        "val25C": "20 k\u03a9",
+        "biasResistor": "2 k\u03a9"
+      },
+      {
+        "name": "Condenser / Coil Sensor",
+        "connector": "BLACK",
+        "val15C": "7.5 k\u03a9",
+        "val25C": "5 k\u03a9",
+        "biasResistor": "5.1 k\u03a9"
+      },
+      {
+        "name": "Ambient Temp Sensor",
+        "connector": "BLACK",
+        "val15C": "7.5 k\u03a9",
+        "val25C": "5 k\u03a9",
+        "biasResistor": "5.1 k\u03a9"
+      }
+    ],
+    "rawNotes": ""
+  },
+  {
+    "id": "a010311-v1-0-godrej-godrej",
+    "model": "A010311 V1.0 GODREJ",
+    "brand": "GODREJ",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -1232,7 +1670,7 @@
   {
     "id": "mite50ap-rs-rev1-1",
     "model": "MITE50AP-RS REV1.1",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -1263,7 +1701,7 @@
   {
     "id": "mite72dg-ab-rev1-5",
     "model": "MITE72DG-AB REV1.5",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Down",
     "sensorCount": 3,
     "sensors": [
@@ -1370,7 +1808,7 @@
   {
     "id": "kfr-35w-bp2n",
     "model": "KFR-35W-BP2N",
-    "brand": "MIDEA / OEM",
+    "brand": "MIDEA",
     "biasType": "Pull-Down",
     "sensorCount": 4,
     "sensors": [

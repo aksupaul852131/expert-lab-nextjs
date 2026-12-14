@@ -19,7 +19,7 @@ export default function TermsPage() {
           <p className="el-legal-updated">Expert Lab &middot; Independent PCB Repair Archive</p>
           <p>By accessing or using Expert Lab, you agree to the following terms governing our independent PCB repair, diagnostic reference, and technical archive platform.</p>
           <h2>1. Independent Repair &amp; Diagnostic Archive</h2>
-          <p>Expert Lab operates as an independent technical archive providing lab-verified and technician-contributed PCB memory reads strictly for <strong>hardware repair, diagnostics, board recovery, and educational reference</strong>. Fees cover server hosting, indexing, checksum verification, and delivery infrastructure.</p>
+          <p>Expert Lab operates as an independent technical archive providing lab-verified and technician-contributed PCB memory reads strictly for <strong>electronic repair, hardware diagnostics, board recovery, and educational reference</strong>. Fees cover archive organization, indexing, checksum verification, and repair support infrastructure.</p>
           <h2>2. Trademarks &amp; Brand Compatibility</h2>
           <p>All appliance, HVAC, and semiconductor brand names are the trademarks of their respective owners and are used <strong>solely for hardware compatibility identification</strong>. Expert Lab is not affiliated with or endorsed by any manufacturer.</p>
           <h2>3. Technician Responsibility &amp; Backup</h2>

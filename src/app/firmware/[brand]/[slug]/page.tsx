@@ -131,7 +131,7 @@ export default async function FirmwareDetailPage({ params }: { params: Promise<{
                 <span className="el-buy-discount">{offPct}% OFF</span>
               </div>
               <p className="el-buy-note">
-                Instant 24-hour archive access for all {item.filesIncluded.length} organized file(s). Fee covers hosting, indexing &amp; verification only.
+                Instant 24-hour archive access for all {item.filesIncluded.length} organized file(s). Fee covers electronic repair archive management, indexing &amp; verification only.
               </p>
 
               <FirmwareDetailActions item={item} />

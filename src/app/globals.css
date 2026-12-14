@@ -670,6 +670,10 @@ button, input, select, textarea {
   color: var(--el-accent);
 }
 
+.el-page-header .el-hero-accent {
+  color: #86efac;
+}
+
 .el-hero-subline {
   margin: 0 0 20px;
   color: var(--el-muted);

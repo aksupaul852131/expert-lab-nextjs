@@ -15,7 +15,7 @@ export default function SiteHeader({ catalog, userName }: SiteHeaderProps) {
   const pathname = usePathname();
   const { cart, openCart } = useCart();
 
-  const isStandaloneAuth = pathname.startsWith('/admin') || (pathname === '/my-account' && !userName);
+  const isStandaloneAuth = pathname.startsWith('/admin') || pathname === '/maintenance' || (pathname === '/my-account' && !userName);
 
   const [couponText, setCouponText] = useState('10LAB');
   const [headerQuery, setHeaderQuery] = useState('');

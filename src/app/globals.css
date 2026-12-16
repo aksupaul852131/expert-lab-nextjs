@@ -7979,3 +7979,115 @@ button, input, select, textarea {
     height: 68px;
   }
 }
+
+/* Temporary Under Maintenance Page */
+.el-maint-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px 16px;
+  background: radial-gradient(circle at 80% 15%, #123c20 0%, #092011 55%, #051109 100%);
+  color: #ffffff;
+}
+
+.el-maint-card {
+  width: min(540px, 100%);
+  background: rgba(255, 255, 255, 0.98);
+  color: var(--el-dark);
+  border: 1px solid rgba(134, 239, 172, 0.35);
+  border-radius: 22px;
+  padding: 34px 30px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.el-maint-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.el-maint-brand img {
+  border-radius: 8px;
+}
+
+.el-maint-brand span {
+  font-family: var(--el-heading-font);
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--el-dark);
+}
+
+.el-maint-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(234, 179, 8, 0.16);
+  border: 1px solid rgba(202, 138, 4, 0.35);
+  color: #854d0e;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.el-maint-card h1 {
+  margin: 0 0 10px;
+  font-family: var(--el-heading-font);
+  font-size: clamp(22px, 4vw, 28px);
+  font-weight: 800;
+  color: var(--el-dark);
+}
+
+.el-maint-card p {
+  margin: 0 0 22px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--el-muted);
+}
+
+.el-maint-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--el-border);
+  text-align: left;
+}
+
+.el-maint-info > div {
+  background: #f6faf7;
+  border: 1px solid var(--el-border);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.el-maint-info span {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--el-muted);
+  text-transform: uppercase;
+}
+
+.el-maint-info strong,
+.el-maint-info a {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--el-accent);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 520px) {
+  .el-maint-card {
+    padding: 26px 18px;
+  }
+  .el-maint-info {
+    grid-template-columns: 1fr;
+  }
+}

@@ -9,7 +9,7 @@ export default function SiteFooter({ userName }: { userName?: string | null }) {
   const [scrollPct, setScrollPct] = useState(0);
   const [showTop, setShowTop] = useState(false);
 
-  const isStandaloneAuth = pathname.startsWith('/admin') || (pathname === '/my-account' && !userName);
+  const isStandaloneAuth = pathname.startsWith('/admin') || pathname === '/maintenance' || (pathname === '/my-account' && !userName);
 
   useEffect(() => {
     if (isStandaloneAuth) return;

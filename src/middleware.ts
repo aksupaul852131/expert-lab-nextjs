@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
 const ADMIN_COOKIE = 'el_admin_session';
+// Toggle this to false when maintenance is finished
+const MAINTENANCE_MODE = true;
 
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
@@ -20,9 +22,23 @@ export function middleware(req: NextRequest) {
     }
   }
 
+  if (MAINTENANCE_MODE) {
+    const isAllowed =
+      pathname === '/maintenance' ||
+      pathname.startsWith('/_next') ||
+      pathname.startsWith('/assets') ||
+      pathname.startsWith('/admin') ||
+      pathname.startsWith('/api/admin') ||
+      pathname === '/favicon.ico';
+
+    if (!isAllowed) {
+      return NextResponse.rewrite(new URL('/maintenance', req.url));
+    }
+  }
+
   return NextResponse.next();
 }
 
 export const config = {
-  matcher: ['/admin/:path*', '/api/admin/:path*'],
+  matcher: ['/((?!_next/static|_next/image|favicon.ico).*)'],
 };
